@@ -1,0 +1,125 @@
+.dnetor-icon-box {
+  --dnetor-icon-box-spacing: 15px;
+}
+
+.dnetor-icon-box-content {
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+}
+
+.dnetor-icon-box-icon {
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  margin-bottom: var(--dnetor-icon-box-spacing);
+}
+.dnetor-icon-box-icon svg path {
+  fill: currentColor;
+}
+
+.dnetor-icon-box-title {
+  font-size: 24px;
+  color: var(--e-global-color-primary);
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.dnetor-icon-box-description {
+  margin-top: 15px;
+}
+
+.elementor-position-top .dnetor-icon-box-wrapper {
+  display: block;
+}
+.elementor-position-top .dnetor-icon-box-icon {
+  margin: 0 0 var(--dnetor-icon-box-spacing);
+}
+
+.elementor-position-left .dnetor-icon-box-wrapper {
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-flow: unset;
+  flex-flow: unset;
+}
+.elementor-position-left .dnetor-icon-box-icon {
+  margin: 0 var(--dnetor-icon-box-spacing) 0 0;
+}
+
+.elementor-position-right .dnetor-icon-box-wrapper {
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: reverse;
+  -ms-flex-flow: row-reverse;
+  flex-flow: row-reverse;
+}
+.elementor-position-right .dnetor-icon-box-icon {
+  margin: 0 0 0 var(--dnetor-icon-box-spacing);
+}
+
+@media (max-width: 1024px) {
+  .elementor-tablet-position-top .dnetor-icon-box-wrapper {
+    display: block;
+  }
+  .elementor-tablet-position-top .dnetor-icon-box-icon {
+    margin: 0 0 var(--dnetor-icon-box-spacing);
+  }
+  .elementor-tablet-position-left .dnetor-icon-box-wrapper {
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-flow: unset;
+    flex-flow: unset;
+  }
+  .elementor-tablet-position-left .dnetor-icon-box-icon {
+    margin: 0 var(--dnetor-icon-box-spacing) 0 0;
+  }
+  .elementor-tablet-position-right .dnetor-icon-box-wrapper {
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: reverse;
+    -ms-flex-flow: row-reverse;
+    flex-flow: row-reverse;
+  }
+  .elementor-tablet-position-right .dnetor-icon-box-icon {
+    margin: 0 0 0 var(--dnetor-icon-box-spacing);
+  }
+}
+@media (max-width: 767px) {
+  .elementor-mobile-position-top .dnetor-icon-box-wrapper {
+    display: block;
+  }
+  .elementor-mobile-position-top .dnetor-icon-box-icon {
+    margin: 0 0 var(--dnetor-icon-box-spacing);
+  }
+  .elementor-mobile-position-left .dnetor-icon-box-wrapper {
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-flow: unset;
+    flex-flow: unset;
+  }
+  .elementor-mobile-position-left .dnetor-icon-box-icon {
+    margin: 0 var(--dnetor-icon-box-spacing) 0 0;
+  }
+  .elementor-mobile-position-right .dnetor-icon-box-wrapper {
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: reverse;
+    -ms-flex-flow: row-reverse;
+    flex-flow: row-reverse;
+  }
+  .elementor-mobile-position-right .dnetor-icon-box-icon {
+    margin: 0 0 0 var(--dnetor-icon-box-spacing);
+  }
+}
+
+/*# sourceMappingURL=icon-box.css.map */

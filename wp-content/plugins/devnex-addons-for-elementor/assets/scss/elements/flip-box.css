@@ -1,0 +1,313 @@
+.dnetor-flip-box {
+  height: 300px;
+  position: relative;
+}
+.dnetor-flip-box .dnetor-flip-box-icon .elementor-icon,
+.dnetor-flip-box .dnetor-flip-flip-image {
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+.dnetor-flip-box .dnetor-flip-box-description {
+  margin-top: 1rem;
+  margin-bottom: 0;
+}
+.dnetor-flip-box .dnetor-flip-box-icon .elementor-icon {
+  color: rgba(0, 0, 0, 0.5);
+}
+.dnetor-flip-box .dnetor-flip-box-title,
+.dnetor-flip-box .dnetor-flip-box-description,
+.dnetor-flip-box .dnetor-flip-box-icon .elementor-icon {
+  color: #fff;
+}
+.dnetor-flip-box .elementor-view-stacked .elementor-icon {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.dnetor-flip-box .elementor-view-framed .elementor-icon {
+  border-color: #fff;
+}
+.dnetor-flip-box .dnetor-flip-flip-image {
+  font-size: 0;
+  width: 20%;
+  overflow: hidden;
+}
+
+.dnetor-flip-box-front {
+  background-color: var(--e-global-color-accent);
+}
+.dnetor-flip-box-front.justify-content-center .dnetor-flip-content {
+  text-align: center;
+}
+.dnetor-flip-box-front.justify-content-end .dnetor-flip-content {
+  text-align: right;
+}
+
+.dnetor-flip-box-back {
+  background-color: var(--e-global-color-primary);
+  display: block;
+}
+.dnetor-flip-box-back.justify-content-center .dnetor-flip-content {
+  text-align: center;
+}
+.dnetor-flip-box-back.justify-content-end .dnetor-flip-content {
+  text-align: right;
+}
+
+.dnetor-flip-box-front,
+.dnetor-flip-box-back {
+  display: -ms-flexbox;
+  display: flex;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  padding: 1rem;
+  -webkit-transition: all 0.6s ease-in-out;
+  -moz-transition: all 0.6s ease-in-out;
+  -o-transition: all 0.6s ease-in-out;
+  -ms-transition: all 0.6s ease-in-out;
+  transition: all 0.6s ease-in-out;
+}
+
+.dnetor-flip-effect-flip {
+  -webkit-perspective: 1000px;
+  perspective: 1000px;
+  -webkit-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+}
+.dnetor-flip-effect-flip.dnetor-flip-box:hover .dnetor-flip-box-back {
+  -webkit-transform: none;
+  -moz-transform: none;
+  -o-transform: none;
+  -ms-transform: none;
+  transform: none;
+}
+.dnetor-flip-effect-flip .dnetor-flip-box-front,
+.dnetor-flip-effect-flip .dnetor-flip-box-back {
+  -webkit-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+.dnetor-flip-effect-flip .dnetor-flip-box-front {
+  -webkit-transform: none;
+  -moz-transform: none;
+  -o-transform: none;
+  -ms-transform: none;
+  transform: none;
+  z-index: 1;
+}
+.dnetor-flip-effect-flip.direction-right .dnetor-flip-box-back {
+  -webkit-transform: rotateX(0) rotateY(-180deg);
+  -moz-transform: rotateX(0) rotateY(-180deg);
+  -o-transform: rotateX(0) rotateY(-180deg);
+  -ms-transform: rotateX(0) rotateY(-180deg);
+  transform: rotateX(0) rotateY(-180deg);
+}
+.dnetor-flip-effect-flip.direction-right:hover .dnetor-flip-box-front {
+  -webkit-transform: rotateX(0) rotateY(180deg);
+  -moz-transform: rotateX(0) rotateY(180deg);
+  -o-transform: rotateX(0) rotateY(180deg);
+  -ms-transform: rotateX(0) rotateY(180deg);
+  transform: rotateX(0) rotateY(180deg);
+}
+.dnetor-flip-effect-flip.direction-left .dnetor-flip-box-back {
+  -webkit-transform: rotateX(0) rotateY(180deg);
+  -moz-transform: rotateX(0) rotateY(180deg);
+  -o-transform: rotateX(0) rotateY(180deg);
+  -ms-transform: rotateX(0) rotateY(180deg);
+  transform: rotateX(0) rotateY(180deg);
+}
+.dnetor-flip-effect-flip.direction-left:hover .dnetor-flip-box-front {
+  -webkit-transform: rotateX(0) rotateY(-180deg);
+  -moz-transform: rotateX(0) rotateY(-180deg);
+  -o-transform: rotateX(0) rotateY(-180deg);
+  -ms-transform: rotateX(0) rotateY(-180deg);
+  transform: rotateX(0) rotateY(-180deg);
+}
+.dnetor-flip-effect-flip.direction-down .dnetor-flip-box-back {
+  -webkit-transform: rotateX(180deg) rotateY(0);
+  -moz-transform: rotateX(180deg) rotateY(0);
+  -o-transform: rotateX(180deg) rotateY(0);
+  -ms-transform: rotateX(180deg) rotateY(0);
+  transform: rotateX(180deg) rotateY(0);
+}
+.dnetor-flip-effect-flip.direction-down:hover .dnetor-flip-box-front {
+  -webkit-transform: rotateX(-180deg) rotateY(0);
+  -moz-transform: rotateX(-180deg) rotateY(0);
+  -o-transform: rotateX(-180deg) rotateY(0);
+  -ms-transform: rotateX(-180deg) rotateY(0);
+  transform: rotateX(-180deg) rotateY(0);
+}
+.dnetor-flip-effect-flip.direction-up .dnetor-flip-box-back {
+  -webkit-transform: rotateX(-180deg) rotateY(0);
+  -moz-transform: rotateX(-180deg) rotateY(0);
+  -o-transform: rotateX(-180deg) rotateY(0);
+  -ms-transform: rotateX(-180deg) rotateY(0);
+  transform: rotateX(-180deg) rotateY(0);
+}
+.dnetor-flip-effect-flip.direction-up:hover .dnetor-flip-box-front {
+  -webkit-transform: rotateX(180deg) rotateY(0);
+  -moz-transform: rotateX(180deg) rotateY(0);
+  -o-transform: rotateX(180deg) rotateY(0);
+  -ms-transform: rotateX(180deg) rotateY(0);
+  transform: rotateX(180deg) rotateY(0);
+}
+
+.dnetor-flip-effect-push.direction-down:hover .dnetor-flip-box-front {
+  -webkit-transform: translateX(0) translateY(100%);
+  -moz-transform: translateX(0) translateY(100%);
+  -o-transform: translateX(0) translateY(100%);
+  -ms-transform: translateX(0) translateY(100%);
+  transform: translateX(0) translateY(100%);
+}
+.dnetor-flip-effect-push.direction-up:hover .dnetor-flip-box-front {
+  -webkit-transform: translateX(0) translateY(-100%);
+  -moz-transform: translateX(0) translateY(-100%);
+  -o-transform: translateX(0) translateY(-100%);
+  -ms-transform: translateX(0) translateY(-100%);
+  transform: translateX(0) translateY(-100%);
+}
+.dnetor-flip-effect-push.direction-right:hover .dnetor-flip-box-front {
+  -webkit-transform: translateX(100%) translateY(0);
+  -moz-transform: translateX(100%) translateY(0);
+  -o-transform: translateX(100%) translateY(0);
+  -ms-transform: translateX(100%) translateY(0);
+  transform: translateX(100%) translateY(0);
+}
+.dnetor-flip-effect-push.direction-left:hover .dnetor-flip-box-front {
+  -webkit-transform: translateX(-100%) translateY(0);
+  -moz-transform: translateX(-100%) translateY(0);
+  -o-transform: translateX(-100%) translateY(0);
+  -ms-transform: translateX(-100%) translateY(0);
+  transform: translateX(-100%) translateY(0);
+}
+
+.dnetor-flip-effect-slide,
+.dnetor-flip-effect-push {
+  overflow: hidden;
+}
+.dnetor-flip-effect-slide.dnetor-flip-box:hover .dnetor-flip-box-back,
+.dnetor-flip-effect-push.dnetor-flip-box:hover .dnetor-flip-box-back {
+  -webkit-transform: none;
+  -moz-transform: none;
+  -o-transform: none;
+  -ms-transform: none;
+  transform: none;
+}
+.dnetor-flip-effect-slide.direction-down .dnetor-flip-box-back,
+.dnetor-flip-effect-push.direction-down .dnetor-flip-box-back {
+  -webkit-transform: translateX(0) translateY(-100%);
+  -moz-transform: translateX(0) translateY(-100%);
+  -o-transform: translateX(0) translateY(-100%);
+  -ms-transform: translateX(0) translateY(-100%);
+  transform: translateX(0) translateY(-100%);
+}
+.dnetor-flip-effect-slide.direction-up .dnetor-flip-box-back,
+.dnetor-flip-effect-push.direction-up .dnetor-flip-box-back {
+  -webkit-transform: translateX(0) translateY(100%);
+  -moz-transform: translateX(0) translateY(100%);
+  -o-transform: translateX(0) translateY(100%);
+  -ms-transform: translateX(0) translateY(100%);
+  transform: translateX(0) translateY(100%);
+}
+.dnetor-flip-effect-slide.direction-right .dnetor-flip-box-back,
+.dnetor-flip-effect-push.direction-right .dnetor-flip-box-back {
+  -webkit-transform: translateX(-100%) translateY(0);
+  -moz-transform: translateX(-100%) translateY(0);
+  -o-transform: translateX(-100%) translateY(0);
+  -ms-transform: translateX(-100%) translateY(0);
+  transform: translateX(-100%) translateY(0);
+}
+.dnetor-flip-effect-slide.direction-left .dnetor-flip-box-back,
+.dnetor-flip-effect-push.direction-left .dnetor-flip-box-back {
+  -webkit-transform: translateX(100%) translateY(0);
+  -moz-transform: translateX(100%) translateY(0);
+  -o-transform: translateX(100%) translateY(0);
+  -ms-transform: translateX(100%) translateY(0);
+  transform: translateX(100%) translateY(0);
+}
+
+.dnetor-flip-effect-zoom-in .dnetor-flip-box-back {
+  -webkit-transition: transform 0.7s, opacity 0.5s 0.2s, -webkit-transform 0.7s;
+  -moz-transition: transform 0.7s, opacity 0.5s 0.2s, -webkit-transform 0.7s;
+  -o-transition: transform 0.7s, opacity 0.5s 0.2s, -webkit-transform 0.7s;
+  -ms-transition: transform 0.7s, opacity 0.5s 0.2s, -webkit-transform 0.7s;
+  transition: transform 0.7s, opacity 0.5s 0.2s, -webkit-transform 0.7s;
+  -webkit-transform: scale(0.7);
+  -moz-transform: scale(0.7);
+  -o-transform: scale(0.7);
+  -ms-transform: scale(0.7);
+  transform: scale(0.7);
+  opacity: 0;
+}
+.dnetor-flip-effect-zoom-in.dnetor-flip-box:hover .dnetor-flip-box-back {
+  -webkit-transition: opacity 0.5s, transform 0.7s, -webkit-transform 0.7s;
+  -moz-transition: opacity 0.5s, transform 0.7s, -webkit-transform 0.7s;
+  -o-transition: opacity 0.5s, transform 0.7s, -webkit-transform 0.7s;
+  -ms-transition: opacity 0.5s, transform 0.7s, -webkit-transform 0.7s;
+  transition: opacity 0.5s, transform 0.7s, -webkit-transform 0.7s;
+  -webkit-transform: scale(1);
+  -moz-transform: scale(1);
+  -o-transform: scale(1);
+  -ms-transform: scale(1);
+  transform: scale(1);
+  opacity: 1;
+}
+
+.dnetor-flip-effect-zoom-out .dnetor-flip-box-front {
+  -webkit-transition: transform 0.7s, opacity 0.35s, width 0.1ms, -webkit-transform 0.7s;
+  -moz-transition: transform 0.7s, opacity 0.35s, width 0.1ms, -webkit-transform 0.7s;
+  -o-transition: transform 0.7s, opacity 0.35s, width 0.1ms, -webkit-transform 0.7s;
+  -ms-transition: transform 0.7s, opacity 0.35s, width 0.1ms, -webkit-transform 0.7s;
+  transition: transform 0.7s, opacity 0.35s, width 0.1ms, -webkit-transform 0.7s;
+  -webkit-transform: scale(1);
+  -moz-transform: scale(1);
+  -o-transform: scale(1);
+  -ms-transform: scale(1);
+  transform: scale(1);
+  opacity: 1;
+  z-index: 1;
+}
+.dnetor-flip-effect-zoom-out.dnetor-flip-box:hover .dnetor-flip-box-front {
+  -webkit-transition: transform 0.8s, opacity 0.7s 0.1s, width 0.1ms 0.7s, -webkit-transform 0.8s;
+  -moz-transition: transform 0.8s, opacity 0.7s 0.1s, width 0.1ms 0.7s, -webkit-transform 0.8s;
+  -o-transition: transform 0.8s, opacity 0.7s 0.1s, width 0.1ms 0.7s, -webkit-transform 0.8s;
+  -ms-transition: transform 0.8s, opacity 0.7s 0.1s, width 0.1ms 0.7s, -webkit-transform 0.8s;
+  transition: transform 0.8s, opacity 0.7s 0.1s, width 0.1ms 0.7s, -webkit-transform 0.8s;
+  -webkit-transform: scale(0.7);
+  -moz-transform: scale(0.7);
+  -o-transform: scale(0.7);
+  -ms-transform: scale(0.7);
+  transform: scale(0.7);
+  opacity: 0;
+}
+
+.dnetor-flip-effect-fade .dnetor-flip-box-back {
+  opacity: 0;
+}
+.dnetor-flip-effect-fade.dnetor-flip-box:hover .dnetor-flip-box-back {
+  opacity: 1;
+}
+
+.dnetor-flip-3d .dnetor-flip-content {
+  -webkit-transform: translateZ(90px) scale(0.91);
+  -moz-transform: translateZ(90px) scale(0.91);
+  -o-transform: translateZ(90px) scale(0.91);
+  -ms-transform: translateZ(90px) scale(0.91);
+  transform: translateZ(90px) scale(0.91);
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.dnetor-flip-box-flipped .dnetor-flip-box-front {
+  display: none !important;
+}
+.dnetor-flip-box-flipped .dnetor-flip-box-back {
+  opacity: 1;
+  -webkit-transform: none !important;
+  -moz-transform: none !important;
+  -o-transform: none !important;
+  -ms-transform: none !important;
+  transform: none !important;
+}
+
+/*# sourceMappingURL=flip-box.css.map */

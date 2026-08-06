@@ -1,0 +1,27 @@
+<?php
+if (!defined('ABSPATH')) {
+    exit;
+} ?>
+
+<div class="swiper-slide dnetor-testimonial-item">
+    <?php dnetor_get_template("layout/testimonial/filed/quote.php", array(
+        'quote_icon_html' => $quote_icon_html,
+    )); ?>
+    <?php dnetor_get_template("layout/testimonial/filed/content.php", array(
+        'item' => $item,
+    )); ?>
+    <?php dnetor_get_template("layout/testimonial/filed/rating.php", array(
+        'html_rating' => $html_rating,
+    )); ?>
+    <div class="dnetor-testimonial-info">
+        <?php dnetor_get_template("layout/testimonial/filed/avatar.php", array(
+            'image_html' => $image_html,
+        )); ?>
+        <?php dnetor_get_template("layout/testimonial/filed/author.php", array(
+            'item' => $item,
+        )); ?>
+        <?php dnetor_get_template("layout/testimonial/filed/job.php", array(
+            'item' => $item,
+        )); ?>
+    </div>
+</div>

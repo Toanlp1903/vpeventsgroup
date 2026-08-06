@@ -1,0 +1,2502 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-11-27 16:39+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/class-dnetor-widgets-manager.php:95
+msgid "DNETOR Addons"
+msgstr ""
+
+#: src/class-dnetor-widgets-manager.php:152
+msgid "Generated Image"
+msgstr ""
+
+#: src/class-dnetor-widgets-manager.php:153
+msgid "View Image"
+msgstr ""
+
+#: src/class-dnetor-widgets-manager.php:158
+msgid "No result images found"
+msgstr ""
+
+#: src/controls/groups/class.text-gradient.php:93
+msgctxt "Text Gradient Control"
+msgid "Classic"
+msgstr ""
+
+#: src/controls/groups/class.text-gradient.php:97
+msgctxt "Text Gradient Control"
+msgid "Gradient"
+msgstr ""
+
+#: src/controls/groups/class.text-gradient.php:118
+msgid "Color Type"
+msgstr ""
+
+#: src/controls/groups/class.text-gradient.php:126
+#: src/helpers/layout/button.php:386 src/helpers/layout/button.php:408
+#: src/helpers/layout/slider.php:400 src/helpers/layout/slider.php:463
+#: src/helpers/layout/slider.php:498
+#: src/widgets/accordion/accordion.class.php:683
+#: src/widgets/accordion/accordion.class.php:723
+#: src/widgets/accordion/accordion.class.php:766
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:104
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:149
+#: src/widgets/countdown/countdown.class.php:513
+#: src/widgets/countdown/countdown.class.php:557
+#: src/widgets/countdown/countdown.class.php:592
+#: src/widgets/flip-box/flip-box.class.php:709
+#: src/widgets/flip-box/flip-box.class.php:1161
+#: src/widgets/icon-box/icon-box.class.php:600
+#: src/widgets/icon-box/icon-box.class.php:641
+#: src/widgets/image-box/image-box.class.php:470
+#: src/widgets/image-box/image-box.class.php:511
+#: src/widgets/image-comparison/image-comparison.class.php:246
+#: src/widgets/image-comparison/image-comparison.class.php:484
+#: src/widgets/Image-marker/Image-marker.class.php:315
+#: src/widgets/Image-marker/Image-marker.class.php:357
+#: src/widgets/Image-marker/Image-marker.class.php:424
+#: src/widgets/instagram/instagram.class.php:143
+#: src/widgets/pricing-table/pricing-table.class.php:392
+#: src/widgets/pricing-table/pricing-table.class.php:444
+#: src/widgets/pricing-table/pricing-table.class.php:497
+#: src/widgets/pricing-table/pricing-table.class.php:534
+#: src/widgets/pricing-table/pricing-table.class.php:586
+#: src/widgets/pricing-table/pricing-table.class.php:685
+msgid "Color"
+msgstr ""
+
+#: src/controls/groups/class.text-gradient.php:140
+msgid "First Color"
+msgstr ""
+
+#: src/controls/groups/class.text-gradient.php:151
+#: src/controls/groups/class.text-gradient.php:177
+msgctxt "Text Gradient Control"
+msgid "Location"
+msgstr ""
+
+#: src/controls/groups/class.text-gradient.php:166
+msgid "Second Color"
+msgstr ""
+
+#: src/controls/groups/class.text-gradient.php:192
+msgctxt "Text Gradient Control"
+msgid "Angle"
+msgstr ""
+
+#: src/helpers/function.php:16 src/helpers/function.php:41
+#: src/helpers/layout/slider.php:196
+#: src/widgets/flip-box/flip-box.class.php:407
+#: src/widgets/flip-box/flip-box.class.php:506
+#: src/widgets/flip-box/flip-box.class.php:958
+#: src/widgets/gallery-justify/gallery-justify.class.php:117
+#: src/widgets/icon-box/icon-box.class.php:75
+#: src/widgets/image-box/image-box.class.php:71
+#: src/widgets/mailchimp/mailchimp.class.php:112
+#: src/widgets/pricing-table/pricing-table.class.php:212
+msgid "Left"
+msgstr ""
+
+#: src/helpers/function.php:20 src/helpers/function.php:45
+#: src/helpers/layout/slider.php:197
+#: src/widgets/flip-box/flip-box.class.php:510
+#: src/widgets/flip-box/flip-box.class.php:962
+#: src/widgets/gallery-justify/gallery-justify.class.php:116
+#: src/widgets/mailchimp/mailchimp.class.php:116
+msgid "Center"
+msgstr ""
+
+#: src/helpers/function.php:24 src/helpers/function.php:49
+#: src/helpers/layout/slider.php:198
+#: src/widgets/flip-box/flip-box.class.php:408
+#: src/widgets/flip-box/flip-box.class.php:514
+#: src/widgets/flip-box/flip-box.class.php:966
+#: src/widgets/gallery-justify/gallery-justify.class.php:118
+#: src/widgets/icon-box/icon-box.class.php:83
+#: src/widgets/image-box/image-box.class.php:79
+#: src/widgets/mailchimp/mailchimp.class.php:120
+#: src/widgets/pricing-table/pricing-table.class.php:213
+msgid "Right"
+msgstr ""
+
+#: src/helpers/function.php:66 src/helpers/layout/slider.php:172
+#: src/widgets/flip-box/flip-box.class.php:530
+#: src/widgets/flip-box/flip-box.class.php:982
+#: src/widgets/icon-box/icon-box.class.php:79
+#: src/widgets/icon-box/icon-box.class.php:98
+#: src/widgets/image-box/image-box.class.php:75
+#: src/widgets/image-box/image-box.class.php:94
+msgid "Top"
+msgstr ""
+
+#: src/helpers/function.php:70 src/helpers/layout/slider.php:173
+#: src/widgets/flip-box/flip-box.class.php:534
+#: src/widgets/flip-box/flip-box.class.php:986
+#: src/widgets/icon-box/icon-box.class.php:102
+#: src/widgets/image-box/image-box.class.php:98
+msgid "Middle"
+msgstr ""
+
+#: src/helpers/function.php:74 src/helpers/layout/slider.php:174
+#: src/widgets/flip-box/flip-box.class.php:538
+#: src/widgets/flip-box/flip-box.class.php:990
+#: src/widgets/icon-box/icon-box.class.php:106
+#: src/widgets/image-box/image-box.class.php:102
+msgid "Bottom"
+msgstr ""
+
+#: src/helpers/function.php:88
+msgid "H1"
+msgstr ""
+
+#: src/helpers/function.php:89
+msgid "H2"
+msgstr ""
+
+#: src/helpers/function.php:90
+msgid "H3"
+msgstr ""
+
+#: src/helpers/function.php:91
+msgid "H4"
+msgstr ""
+
+#: src/helpers/function.php:92
+msgid "H5"
+msgstr ""
+
+#: src/helpers/function.php:93
+msgid "H6"
+msgstr ""
+
+#: src/helpers/function.php:94
+msgid "div"
+msgstr ""
+
+#: src/helpers/function.php:95
+msgid "span"
+msgstr ""
+
+#: src/helpers/function.php:96
+msgid "p"
+msgstr ""
+
+#: src/helpers/function.php:107
+msgid "Choose Animation"
+msgstr ""
+
+#: src/helpers/function.php:108
+#: src/widgets/fancy-text/fancy-text.class.php:138
+#: src/widgets/flip-box/flip-box.class.php:393
+msgid "Zoom In"
+msgstr ""
+
+#: src/helpers/function.php:109
+#: src/widgets/fancy-text/fancy-text.class.php:139
+#: src/widgets/flip-box/flip-box.class.php:394
+msgid "Zoom Out"
+msgstr ""
+
+#: src/helpers/function.php:110 src/widgets/icon-box/icon-box.class.php:509
+msgid "Rotate"
+msgstr ""
+
+#: src/helpers/function.php:111
+msgid "Slide Left"
+msgstr ""
+
+#: src/helpers/function.php:112
+msgid "Slide Right"
+msgstr ""
+
+#: src/helpers/function.php:113
+msgid "Slide Top"
+msgstr ""
+
+#: src/helpers/function.php:114
+msgid "Slide Bottom"
+msgstr ""
+
+#: src/helpers/layout/button.php:18 src/helpers/layout/button.php:115
+#: src/widgets/ai-chatbot/ai-chatbot.class.php:76
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:96
+#: src/widgets/button/button.class.php:19
+#: src/widgets/mailchimp/mailchimp.class.php:56
+#: src/widgets/mailchimp/mailchimp.class.php:250
+#: src/widgets/video-popup/video-popup.class.php:55
+msgid "Button"
+msgstr ""
+
+#: src/helpers/layout/button.php:25
+#: src/widgets/icon-box/icon-box.class.php:310
+#: src/widgets/Image-marker/Image-marker.class.php:86
+#: src/widgets/pricing-table/pricing-table.class.php:113
+#: src/widgets/video-popup/video-popup.class.php:62
+msgid "Type"
+msgstr ""
+
+#: src/helpers/layout/button.php:29
+msgid "Simple"
+msgstr ""
+
+#: src/helpers/layout/button.php:30
+#: src/widgets/video-popup/video-popup.class.php:67
+msgid "Outline"
+msgstr ""
+
+#: src/helpers/layout/button.php:31 src/helpers/layout/button.php:70
+#: src/widgets/client-logo/client-logo.class.php:80
+#: src/widgets/flip-box/flip-box.class.php:362
+#: src/widgets/heading/heading.class.php:80
+#: src/widgets/icon-box/icon-box.class.php:229
+#: src/widgets/image/image.class.php:88
+#: src/widgets/image-box/image-box.class.php:206
+#: src/widgets/Image-marker/Image-marker.class.php:126
+#: src/widgets/team-member/team-member.class.php:132
+#: src/widgets/video-popup/video-popup.class.php:68
+#: src/widgets/video-popup/video-popup.class.php:160
+#: src/widgets/video-popup/video-popup.class.php:182
+#: src/widgets/video-popup/video-popup.class.php:203
+msgid "Link"
+msgstr ""
+
+#: src/helpers/layout/button.php:39
+#: src/widgets/flip-box/flip-box.class.php:151
+#: src/widgets/flip-box/flip-box.class.php:304
+#: src/widgets/icon-box/icon-box.class.php:163
+#: src/widgets/team-member/team-member.class.php:456
+#: src/widgets/video-popup/video-popup.class.php:76
+msgid "Shape"
+msgstr ""
+
+#: src/helpers/layout/button.php:43
+#: src/widgets/video-popup/video-popup.class.php:80
+msgid "Rounded"
+msgstr ""
+
+#: src/helpers/layout/button.php:44
+#: src/widgets/flip-box/flip-box.class.php:155
+#: src/widgets/flip-box/flip-box.class.php:308
+#: src/widgets/icon-box/icon-box.class.php:167
+#: src/widgets/team-member/team-member.class.php:460
+#: src/widgets/video-popup/video-popup.class.php:81
+msgid "Square"
+msgstr ""
+
+#: src/helpers/layout/button.php:45
+#: src/widgets/video-popup/video-popup.class.php:82
+msgid "Round"
+msgstr ""
+
+#: src/helpers/layout/button.php:56
+#: src/widgets/fancy-text/fancy-text.class.php:71
+#: src/widgets/heading/heading.class.php:69
+#: src/widgets/heading/heading.class.php:112
+#: src/widgets/heading/heading.class.php:126
+#: src/widgets/Image-marker/Image-marker.class.php:90
+#: src/widgets/Image-marker/Image-marker.class.php:99
+#: src/widgets/pricing-table/pricing-table.class.php:249
+#: src/widgets/pricing-table/pricing-table.class.php:339
+#: src/widgets/video-popup/video-popup.class.php:93
+msgid "Text"
+msgstr ""
+
+#: src/helpers/layout/button.php:62 src/helpers/layout/button.php:63
+#: src/widgets/video-popup/video-popup.class.php:99
+#: src/widgets/video-popup/video-popup.class.php:100
+msgid "Click here"
+msgstr ""
+
+#: src/helpers/layout/button.php:75
+#: src/widgets/client-logo/client-logo.class.php:82
+#: src/widgets/flip-box/flip-box.class.php:369
+#: src/widgets/Image-marker/Image-marker.class.php:128
+#: src/widgets/team-member/team-member.class.php:137
+msgid "https://your-link.com"
+msgstr ""
+
+#: src/helpers/layout/button.php:85 src/helpers/layout/button.php:327
+#: src/widgets/accordion/accordion.class.php:180
+#: src/widgets/accordion/accordion.class.php:207
+#: src/widgets/flip-box/flip-box.class.php:79
+#: src/widgets/flip-box/flip-box.class.php:118
+#: src/widgets/flip-box/flip-box.class.php:232
+#: src/widgets/flip-box/flip-box.class.php:271
+#: src/widgets/flip-box/flip-box.class.php:698
+#: src/widgets/flip-box/flip-box.class.php:1150
+#: src/widgets/icon-box/icon-box.class.php:194
+#: src/widgets/icon-box/icon-box.class.php:340
+#: src/widgets/Image-marker/Image-marker.class.php:91
+#: src/widgets/Image-marker/Image-marker.class.php:111
+#: src/widgets/instagram/instagram.class.php:134
+#: src/widgets/pricing-table/pricing-table.class.php:118
+#: src/widgets/pricing-table/pricing-table.class.php:127
+#: src/widgets/pricing-table/pricing-table.class.php:237
+#: src/widgets/pricing-table/pricing-table.class.php:712
+#: src/widgets/video-popup/video-popup.class.php:107
+msgid "Icon"
+msgstr ""
+
+#: src/helpers/layout/button.php:94
+#: src/widgets/video-popup/video-popup.class.php:116
+msgid "Icon Position"
+msgstr ""
+
+#: src/helpers/layout/button.php:98
+#: src/widgets/image-comparison/image-comparison.class.php:154
+#: src/widgets/video-popup/video-popup.class.php:120
+msgid "Before"
+msgstr ""
+
+#: src/helpers/layout/button.php:99
+#: src/widgets/image-comparison/image-comparison.class.php:166
+#: src/widgets/video-popup/video-popup.class.php:121
+msgid "After"
+msgstr ""
+
+#: src/helpers/layout/button.php:123 src/helpers/layout/gallery.php:288
+#: src/helpers/layout/grid.php:28
+#: src/widgets/countdown/countdown.class.php:361
+#: src/widgets/countdown/countdown.class.php:640
+#: src/widgets/counter/counter.class.php:153
+#: src/widgets/fancy-text/fancy-text.class.php:227
+#: src/widgets/fancy-text/fancy-text.class.php:264
+#: src/widgets/flip-box/flip-box.class.php:501
+#: src/widgets/flip-box/flip-box.class.php:953
+#: src/widgets/heading/heading.class.php:217
+#: src/widgets/icon-box/icon-box.class.php:123
+#: src/widgets/image/image.class.php:121
+#: src/widgets/image-box/image-box.class.php:119
+#: src/widgets/mailchimp/mailchimp.class.php:108
+#: src/widgets/pricing-table/pricing-table.class.php:71
+msgid "Alignment"
+msgstr ""
+
+#: src/helpers/layout/button.php:151 src/helpers/layout/button.php:379
+#: src/helpers/layout/grid.php:153 src/helpers/layout/slider.php:243
+#: src/helpers/layout/slider.php:457
+#: src/widgets/accordion/accordion.class.php:472
+#: src/widgets/accordion/accordion.class.php:677
+#: src/widgets/client-logo/client-logo.class.php:139
+#: src/widgets/heading/heading.class.php:275
+#: src/widgets/heading/heading.class.php:400
+#: src/widgets/icon-box/icon-box.class.php:350
+#: src/widgets/image-box/image-box.class.php:286
+#: src/widgets/mailchimp/mailchimp.class.php:142
+#: src/widgets/mailchimp/mailchimp.class.php:257
+#: src/widgets/pricing-table/pricing-table.class.php:723
+#: src/widgets/team-member/team-member.class.php:258
+#: src/widgets/team-member/team-member.class.php:499
+msgid "Normal"
+msgstr ""
+
+#: src/helpers/layout/button.php:158 src/helpers/layout/button.php:206
+#: src/helpers/layout/gallery.php:303
+#: src/widgets/accordion/accordion.class.php:319
+#: src/widgets/accordion/accordion.class.php:486
+#: src/widgets/accordion/accordion.class.php:549
+#: src/widgets/accordion/accordion.class.php:612
+#: src/widgets/countdown/countdown.class.php:656
+#: src/widgets/counter/counter.class.php:172
+#: src/widgets/counter/counter.class.php:200
+#: src/widgets/flip-box/flip-box.class.php:858
+#: src/widgets/flip-box/flip-box.class.php:917
+#: src/widgets/flip-box/flip-box.class.php:1309
+#: src/widgets/flip-box/flip-box.class.php:1368
+#: src/widgets/mailchimp/mailchimp.class.php:146
+#: src/widgets/mailchimp/mailchimp.class.php:187
+#: src/widgets/mailchimp/mailchimp.class.php:261
+#: src/widgets/mailchimp/mailchimp.class.php:299
+#: src/widgets/pricing-table/pricing-table.class.php:269
+#: src/widgets/team-member/team-member.class.php:264
+#: src/widgets/team-member/team-member.class.php:281
+#: src/widgets/team-member/team-member.class.php:336
+#: src/widgets/team-member/team-member.class.php:392
+#: src/widgets/team-member/team-member.class.php:506
+#: src/widgets/team-member/team-member.class.php:558
+msgid "Text Color"
+msgstr ""
+
+#: src/helpers/layout/button.php:170 src/helpers/layout/button.php:218
+#: src/widgets/ai-chatbot/ai-chatbot.class.php:109
+#: src/widgets/image-comparison/image-comparison.class.php:496
+#: src/widgets/mailchimp/mailchimp.class.php:154
+#: src/widgets/mailchimp/mailchimp.class.php:195
+#: src/widgets/mailchimp/mailchimp.class.php:269
+#: src/widgets/mailchimp/mailchimp.class.php:307
+#: src/widgets/team-member/team-member.class.php:534
+#: src/widgets/team-member/team-member.class.php:585
+msgid "Border Color"
+msgstr ""
+
+#: src/helpers/layout/button.php:199 src/helpers/layout/button.php:401
+#: src/helpers/layout/grid.php:187 src/helpers/layout/slider.php:268
+#: src/helpers/layout/slider.php:492
+#: src/widgets/accordion/accordion.class.php:533
+#: src/widgets/accordion/accordion.class.php:717
+#: src/widgets/client-logo/client-logo.class.php:183
+#: src/widgets/heading/heading.class.php:286
+#: src/widgets/heading/heading.class.php:477
+#: src/widgets/icon-box/icon-box.class.php:388
+#: src/widgets/image-box/image-box.class.php:341
+#: src/widgets/image-comparison/image-comparison.class.php:130
+#: src/widgets/mailchimp/mailchimp.class.php:295
+#: src/widgets/pricing-table/pricing-table.class.php:751
+#: src/widgets/team-member/team-member.class.php:276
+#: src/widgets/team-member/team-member.class.php:551
+msgid "Hover"
+msgstr ""
+
+#: src/helpers/layout/button.php:245
+#: src/widgets/icon-box/icon-box.class.php:424
+#: src/widgets/image-comparison/image-comparison.class.php:140
+msgid "Hover Animation"
+msgstr ""
+
+#: src/helpers/layout/button.php:257 src/widgets/heading/heading.class.php:600
+#: src/widgets/image/image.class.php:133
+#: src/widgets/image-box/image-box.class.php:396
+#: src/widgets/Image-marker/Image-marker.class.php:242
+msgid "Width"
+msgstr ""
+
+#: src/helpers/layout/button.php:273
+#: src/widgets/flip-box/flip-box.class.php:450
+#: src/widgets/heading/heading.class.php:631
+#: src/widgets/image/image.class.php:203
+msgid "Height"
+msgstr ""
+
+#: src/helpers/layout/button.php:298 src/helpers/layout/gallery.php:248
+#: src/helpers/layout/grid.php:246 src/helpers/layout/slider.php:328
+#: src/widgets/accordion/accordion.class.php:519
+#: src/widgets/accordion/accordion.class.php:582
+#: src/widgets/accordion/accordion.class.php:645
+#: src/widgets/countdown/countdown.class.php:462
+#: src/widgets/fancy-text/fancy-text.class.php:332
+#: src/widgets/fancy-text/fancy-text.class.php:417
+#: src/widgets/flip-box/flip-box.class.php:472
+#: src/widgets/flip-box/flip-box.class.php:677
+#: src/widgets/flip-box/flip-box.class.php:813
+#: src/widgets/flip-box/flip-box.class.php:1129
+#: src/widgets/flip-box/flip-box.class.php:1265
+#: src/widgets/icon-box/icon-box.class.php:546
+#: src/widgets/image/image.class.php:234
+#: src/widgets/image-box/image-box.class.php:419
+#: src/widgets/image-comparison/image-comparison.class.php:197
+#: src/widgets/image-comparison/image-comparison.class.php:360
+#: src/widgets/image-comparison/image-comparison.class.php:507
+#: src/widgets/Image-marker/Image-marker.class.php:284
+#: src/widgets/Image-marker/Image-marker.class.php:463
+#: src/widgets/instagram/instagram.class.php:121
+#: src/widgets/mailchimp/mailchimp.class.php:235
+#: src/widgets/mailchimp/mailchimp.class.php:356
+#: src/widgets/pricing-table/pricing-table.class.php:809
+#: src/widgets/team-member/team-member.class.php:232
+#: src/widgets/team-member/team-member.class.php:604
+msgid "Border Radius"
+msgstr ""
+
+#: src/helpers/layout/button.php:310 src/helpers/layout/grid.php:257
+#: src/helpers/layout/slider.php:339
+#: src/widgets/accordion/accordion.class.php:356
+#: src/widgets/accordion/accordion.class.php:451
+#: src/widgets/countdown/countdown.class.php:474
+#: src/widgets/countdown/countdown.class.php:682
+#: src/widgets/fancy-text/fancy-text.class.php:343
+#: src/widgets/flip-box/flip-box.class.php:574
+#: src/widgets/flip-box/flip-box.class.php:1026
+#: src/widgets/icon-box/icon-box.class.php:475
+#: src/widgets/image-comparison/image-comparison.class.php:413
+#: src/widgets/Image-marker/Image-marker.class.php:295
+#: src/widgets/Image-marker/Image-marker.class.php:474
+#: src/widgets/mailchimp/mailchimp.class.php:215
+#: src/widgets/mailchimp/mailchimp.class.php:337
+#: src/widgets/pricing-table/pricing-table.class.php:649
+#: src/widgets/pricing-table/pricing-table.class.php:821
+#: src/widgets/pricing-table/pricing-table.class.php:862
+#: src/widgets/pricing-table/pricing-table.class.php:875
+#: src/widgets/team-member/team-member.class.php:658
+msgid "Padding"
+msgstr ""
+
+#: src/helpers/layout/button.php:338
+msgid "Icon Spacing"
+msgstr ""
+
+#: src/helpers/layout/button.php:355 src/helpers/layout/slider.php:377
+#: src/widgets/countdown/countdown.class.php:605
+#: src/widgets/flip-box/flip-box.class.php:618
+#: src/widgets/flip-box/flip-box.class.php:1070
+#: src/widgets/icon-box/icon-box.class.php:457
+msgid "Size"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:19 src/helpers/layout/gallery.php:131
+#: src/widgets/accordion/accordion.class.php:68
+#: src/widgets/accordion/accordion.class.php:246
+#: src/widgets/accordion/accordion.class.php:302
+#: src/widgets/ai-chatbot/ai-chatbot.class.php:51
+#: src/widgets/ai-chatbot/ai-chatbot.class.php:90
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:52
+#: src/widgets/client-logo/client-logo.class.php:49
+#: src/widgets/client-logo/client-logo.class.php:126
+#: src/widgets/contact-form-7/contact-form-7.class.php:67
+#: src/widgets/countdown/countdown.class.php:61
+#: src/widgets/counter/counter.class.php:145
+#: src/widgets/fancy-text/fancy-text.class.php:61
+#: src/widgets/gallery-justify/gallery-justify.class.php:58
+#: src/widgets/gallery-metro/gallery-metro.class.php:49
+#: src/widgets/icon-box/icon-box.class.php:62
+#: src/widgets/icon-box/icon-box.class.php:566
+#: src/widgets/image/image.class.php:49 src/widgets/image/image.class.php:113
+#: src/widgets/image-box/image-box.class.php:58
+#: src/widgets/image-box/image-box.class.php:436
+#: src/widgets/image-comparison/image-comparison.class.php:62
+#: src/widgets/image-comparison/image-comparison.class.php:181
+#: src/widgets/Image-marker/Image-marker.class.php:57
+#: src/widgets/Image-marker/Image-marker.class.php:150
+#: src/widgets/instagram/instagram.class.php:53
+#: src/widgets/instagram/instagram.class.php:86
+#: src/widgets/mailchimp/mailchimp.class.php:84
+#: src/widgets/pricing-table/pricing-table.class.php:64
+#: src/widgets/team-member/team-member.class.php:58
+msgid "Content"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:26 src/helpers/layout/gallery.php:138
+#: src/widgets/gallery-justify/gallery-justify.class.php:65
+#: src/widgets/gallery-metro/gallery-metro.class.php:56
+msgid "Add Images"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:47 src/helpers/layout/gallery.php:158
+#: src/widgets/gallery-justify/gallery-justify.class.php:86
+#: src/widgets/gallery-metro/gallery-metro.class.php:68
+msgid "Lightbox"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:51 src/helpers/layout/gallery.php:162
+#: src/widgets/fancy-text/fancy-text.class.php:188
+#: src/widgets/fancy-text/fancy-text.class.php:204
+#: src/widgets/fancy-text/fancy-text.class.php:300
+#: src/widgets/gallery-justify/gallery-justify.class.php:90
+#: src/widgets/gallery-metro/gallery-metro.class.php:72
+msgid "Yes"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:52 src/helpers/layout/gallery.php:163
+#: src/widgets/fancy-text/fancy-text.class.php:189
+#: src/widgets/fancy-text/fancy-text.class.php:205
+#: src/widgets/fancy-text/fancy-text.class.php:301
+#: src/widgets/gallery-justify/gallery-justify.class.php:91
+#: src/widgets/gallery-metro/gallery-metro.class.php:73
+msgid "No"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:60 src/helpers/layout/gallery.php:171
+#: src/widgets/client-logo/client-logo.class.php:54
+#: src/widgets/gallery-justify/gallery-justify.class.php:99
+#: src/widgets/image/image.class.php:78
+#: src/widgets/image-box/image-box.class.php:274
+#: src/widgets/team-member/team-member.class.php:210
+msgid "Hover Effect"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:70 src/helpers/layout/gallery.php:179
+#: src/helpers/layout/grid.php:50 src/helpers/layout/grid.php:101
+#: src/widgets/gallery-metro/gallery-metro.class.php:81
+msgid "Columns"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:76
+#: src/widgets/gallery-metro/gallery-metro.class.php:87
+msgid "Auto"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:77
+#: src/widgets/gallery-metro/gallery-metro.class.php:88
+#: src/widgets/gallery-metro/gallery-metro.class.php:196
+#: src/widgets/gallery-metro/gallery-metro.class.php:221
+msgid "1"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:78
+#: src/widgets/gallery-metro/gallery-metro.class.php:89
+#: src/widgets/gallery-metro/gallery-metro.class.php:197
+#: src/widgets/gallery-metro/gallery-metro.class.php:222
+msgid "2"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:79
+#: src/widgets/gallery-metro/gallery-metro.class.php:90
+#: src/widgets/gallery-metro/gallery-metro.class.php:198
+#: src/widgets/gallery-metro/gallery-metro.class.php:223
+msgid "3"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:80
+#: src/widgets/gallery-metro/gallery-metro.class.php:91
+#: src/widgets/gallery-metro/gallery-metro.class.php:199
+#: src/widgets/gallery-metro/gallery-metro.class.php:224
+msgid "4"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:81
+#: src/widgets/gallery-metro/gallery-metro.class.php:92
+#: src/widgets/gallery-metro/gallery-metro.class.php:200
+#: src/widgets/gallery-metro/gallery-metro.class.php:225
+msgid "5"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:82
+#: src/widgets/gallery-metro/gallery-metro.class.php:93
+#: src/widgets/gallery-metro/gallery-metro.class.php:201
+#: src/widgets/gallery-metro/gallery-metro.class.php:226
+msgid "6"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:83
+#: src/widgets/gallery-metro/gallery-metro.class.php:94
+#: src/widgets/gallery-metro/gallery-metro.class.php:207
+#: src/widgets/gallery-metro/gallery-metro.class.php:232
+msgid "12"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:89 src/helpers/layout/gallery.php:190
+#: src/helpers/layout/grid.php:60 src/helpers/layout/grid.php:111
+#: src/widgets/gallery-metro/gallery-metro.class.php:103
+msgid "Column Spacing"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:102 src/helpers/layout/gallery.php:202
+#: src/helpers/layout/grid.php:72 src/helpers/layout/grid.php:123
+#: src/widgets/gallery-metro/gallery-metro.class.php:116
+msgid "Row Spacing"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:117 src/helpers/layout/gallery.php:216
+#: src/widgets/counter/counter.class.php:131
+#: src/widgets/flip-box/flip-box.class.php:134
+#: src/widgets/flip-box/flip-box.class.php:287
+#: src/widgets/gallery-justify/gallery-justify.class.php:168
+#: src/widgets/gallery-metro/gallery-metro.class.php:131
+#: src/widgets/icon-box/icon-box.class.php:148
+#: src/widgets/image/image.class.php:99
+#: src/widgets/team-member/team-member.class.php:441
+#: src/widgets/video-popup/video-popup.class.php:474
+msgid "View"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:231
+#: src/widgets/flip-box/flip-box.class.php:75
+#: src/widgets/flip-box/flip-box.class.php:228
+#: src/widgets/flip-box/flip-box.class.php:587
+#: src/widgets/flip-box/flip-box.class.php:1039
+#: src/widgets/image/image.class.php:25
+#: src/widgets/image-box/image-box.class.php:266
+#: src/widgets/instagram/instagram.class.php:92
+#: src/widgets/pricing-table/pricing-table.class.php:119
+#: src/widgets/pricing-table/pricing-table.class.php:851
+#: src/widgets/team-member/team-member.class.php:203
+msgid "Image"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:267
+msgid "Caption"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:275
+msgid "Display"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:279 src/helpers/layout/slider.php:61
+#: src/helpers/layout/slider.php:75
+#: src/widgets/countdown/countdown.class.php:111
+#: src/widgets/countdown/countdown.class.php:122
+#: src/widgets/countdown/countdown.class.php:133
+#: src/widgets/countdown/countdown.class.php:144
+#: src/widgets/countdown/countdown.class.php:155
+#: src/widgets/countdown/countdown.class.php:166
+#: src/widgets/countdown/countdown.class.php:180
+#: src/widgets/flip-box/flip-box.class.php:427
+#: src/widgets/gallery-metro/gallery-metro.class.php:154
+#: src/widgets/image-comparison/image-comparison.class.php:142
+#: src/widgets/Image-marker/Image-marker.class.php:395
+#: src/widgets/video-popup/video-popup.class.php:312
+#: src/widgets/video-popup/video-popup.class.php:327
+#: src/widgets/video-popup/video-popup.class.php:354
+#: src/widgets/video-popup/video-popup.class.php:396
+#: src/widgets/video-popup/video-popup.class.php:410
+#: src/widgets/video-popup/video-popup.class.php:424
+#: src/widgets/video-popup/video-popup.class.php:450
+msgid "Show"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:280 src/helpers/layout/slider.php:60
+#: src/helpers/layout/slider.php:74
+#: src/widgets/countdown/countdown.class.php:112
+#: src/widgets/countdown/countdown.class.php:123
+#: src/widgets/countdown/countdown.class.php:134
+#: src/widgets/countdown/countdown.class.php:145
+#: src/widgets/countdown/countdown.class.php:156
+#: src/widgets/countdown/countdown.class.php:167
+#: src/widgets/countdown/countdown.class.php:181
+#: src/widgets/countdown/countdown.class.php:277
+#: src/widgets/flip-box/flip-box.class.php:428
+#: src/widgets/gallery-justify/gallery-justify.class.php:115
+#: src/widgets/gallery-metro/gallery-metro.class.php:155
+#: src/widgets/image-comparison/image-comparison.class.php:143
+#: src/widgets/Image-marker/Image-marker.class.php:396
+#: src/widgets/video-popup/video-popup.class.php:311
+#: src/widgets/video-popup/video-popup.class.php:326
+#: src/widgets/video-popup/video-popup.class.php:353
+#: src/widgets/video-popup/video-popup.class.php:395
+#: src/widgets/video-popup/video-popup.class.php:409
+#: src/widgets/video-popup/video-popup.class.php:423
+#: src/widgets/video-popup/video-popup.class.php:449
+msgid "Hide"
+msgstr ""
+
+#: src/helpers/layout/gallery.php:337
+#: src/widgets/countdown/countdown.class.php:444
+#: src/widgets/countdown/countdown.class.php:524
+#: src/widgets/counter/counter.class.php:217
+#: src/widgets/counter/counter.class.php:263
+#: src/widgets/counter/counter.class.php:309
+#: src/widgets/flip-box/flip-box.class.php:598
+#: src/widgets/flip-box/flip-box.class.php:753
+#: src/widgets/flip-box/flip-box.class.php:896
+#: src/widgets/flip-box/flip-box.class.php:1050
+#: src/widgets/flip-box/flip-box.class.php:1205
+#: src/widgets/flip-box/flip-box.class.php:1347
+#: src/widgets/gallery-justify/gallery-justify.class.php:153
+#: src/widgets/heading/heading.class.php:323
+#: src/widgets/heading/heading.class.php:367
+#: src/widgets/heading/heading.class.php:581
+#: src/widgets/icon-box/icon-box.class.php:436
+#: src/widgets/icon-box/icon-box.class.php:583
+#: src/widgets/image-box/image-box.class.php:378
+#: src/widgets/image-box/image-box.class.php:453
+#: src/widgets/image-comparison/image-comparison.class.php:299
+#: src/widgets/Image-marker/Image-marker.class.php:336
+#: src/widgets/team-member/team-member.class.php:305
+#: src/widgets/team-member/team-member.class.php:362
+#: src/widgets/team-member/team-member.class.php:412
+#: src/widgets/team-member/team-member.class.php:639
+msgid "Spacing"
+msgstr ""
+
+#: src/helpers/layout/grid.php:20 src/helpers/layout/grid.php:95
+msgid "Grid Options"
+msgstr ""
+
+#: src/helpers/layout/grid.php:40 src/helpers/layout/slider.php:37
+#: src/widgets/icon-box/icon-box.class.php:94
+#: src/widgets/image-box/image-box.class.php:90
+#: src/widgets/image-comparison/image-comparison.class.php:118
+msgid "Vertical"
+msgstr ""
+
+#: src/helpers/layout/grid.php:146
+msgid "Grid"
+msgstr ""
+
+#: src/helpers/layout/grid.php:167 src/helpers/layout/grid.php:201
+#: src/helpers/layout/slider.php:257 src/helpers/layout/slider.php:282
+#: src/widgets/accordion/accordion.class.php:696
+#: src/widgets/accordion/accordion.class.php:736
+#: src/widgets/accordion/accordion.class.php:779
+#: src/widgets/ai-chatbot/ai-chatbot.class.php:98
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:115
+#: src/widgets/countdown/countdown.class.php:425
+#: src/widgets/flip-box/flip-box.class.php:725
+#: src/widgets/flip-box/flip-box.class.php:1177
+#: src/widgets/image-comparison/image-comparison.class.php:463
+#: src/widgets/mailchimp/mailchimp.class.php:162
+#: src/widgets/mailchimp/mailchimp.class.php:203
+#: src/widgets/mailchimp/mailchimp.class.php:277
+#: src/widgets/mailchimp/mailchimp.class.php:315
+#: src/widgets/pricing-table/pricing-table.class.php:696
+#: src/widgets/pricing-table/pricing-table.class.php:740
+#: src/widgets/team-member/team-member.class.php:518
+#: src/widgets/team-member/team-member.class.php:570
+msgid "Background Color"
+msgstr ""
+
+#: src/helpers/layout/grid.php:179 src/helpers/layout/grid.php:213
+#: src/helpers/layout/slider.php:319 src/helpers/layout/slider.php:483
+#: src/helpers/layout/slider.php:520
+#: src/widgets/accordion/accordion.class.php:348
+#: src/widgets/accordion/accordion.class.php:511
+#: src/widgets/accordion/accordion.class.php:574
+#: src/widgets/accordion/accordion.class.php:638
+#: src/widgets/accordion/accordion.class.php:707
+#: src/widgets/accordion/accordion.class.php:748
+#: src/widgets/accordion/accordion.class.php:791
+#: src/widgets/fancy-text/fancy-text.class.php:323
+#: src/widgets/fancy-text/fancy-text.class.php:409
+#: src/widgets/heading/heading.class.php:417
+#: src/widgets/heading/heading.class.php:494
+#: src/widgets/image-comparison/image-comparison.class.php:189
+#: src/widgets/image-comparison/image-comparison.class.php:337
+#: src/widgets/Image-marker/Image-marker.class.php:276
+#: src/widgets/Image-marker/Image-marker.class.php:455
+#: src/widgets/instagram/instagram.class.php:113
+#: src/widgets/pricing-table/pricing-table.class.php:801
+msgid "Border"
+msgstr ""
+
+#: src/helpers/layout/grid.php:221 src/helpers/layout/slider.php:293
+#: src/widgets/icon-box/icon-box.class.php:324
+#: src/widgets/image-box/image-box.class.php:319
+msgid "Transition Duration"
+msgstr ""
+
+#: src/helpers/layout/slider.php:20
+msgid "Slider Options"
+msgstr ""
+
+#: src/helpers/layout/slider.php:28
+msgid "Slider Type"
+msgstr ""
+
+#: src/helpers/layout/slider.php:33
+#: src/widgets/countdown/countdown.class.php:376
+#: src/widgets/image-comparison/image-comparison.class.php:117
+msgid "Horizontal"
+msgstr ""
+
+#: src/helpers/layout/slider.php:46
+msgid "Slides To Show"
+msgstr ""
+
+#: src/helpers/layout/slider.php:57
+msgid "Navigation Arrow"
+msgstr ""
+
+#: src/helpers/layout/slider.php:71
+msgid "Navigation Dots"
+msgstr ""
+
+#: src/helpers/layout/slider.php:85
+msgid "Center Mode"
+msgstr ""
+
+#: src/helpers/layout/slider.php:87 src/helpers/layout/slider.php:112
+#: src/helpers/layout/slider.php:137
+msgid "On"
+msgstr ""
+
+#: src/helpers/layout/slider.php:88 src/helpers/layout/slider.php:113
+#: src/helpers/layout/slider.php:138
+msgid "Off"
+msgstr ""
+
+#: src/helpers/layout/slider.php:97
+msgid "Center Padding"
+msgstr ""
+
+#: src/helpers/layout/slider.php:98
+msgid "Side padding when in center mode (px/%)"
+msgstr ""
+
+#: src/helpers/layout/slider.php:110
+msgid "Autoplay Slides"
+msgstr ""
+
+#: src/helpers/layout/slider.php:122
+msgid "Autoplay Speed"
+msgstr ""
+
+#: src/helpers/layout/slider.php:135
+msgid "Infinite Loop"
+msgstr ""
+
+#: src/helpers/layout/slider.php:147
+msgid "Transition Speed"
+msgstr ""
+
+#: src/helpers/layout/slider.php:154
+msgid "Space Between Items"
+msgstr ""
+
+#: src/helpers/layout/slider.php:167
+msgid "Content Position"
+msgstr ""
+
+#: src/helpers/layout/slider.php:171 src/helpers/layout/slider.php:195
+#: src/helpers/layout/slider.php:429
+#: src/widgets/flip-box/flip-box.class.php:137
+#: src/widgets/flip-box/flip-box.class.php:290
+#: src/widgets/icon-box/icon-box.class.php:139
+#: src/widgets/icon-box/icon-box.class.php:151
+#: src/widgets/image-box/image-box.class.php:135
+#: src/widgets/team-member/team-member.class.php:69
+#: src/widgets/team-member/team-member.class.php:444
+msgid "Default"
+msgstr ""
+
+#: src/helpers/layout/slider.php:191
+msgid "Content Alignment"
+msgstr ""
+
+#: src/helpers/layout/slider.php:224
+msgid "Slider"
+msgstr ""
+
+#: src/helpers/layout/slider.php:232
+msgid "Same Height"
+msgstr ""
+
+#: src/helpers/layout/slider.php:234
+msgid "Enable"
+msgstr ""
+
+#: src/helpers/layout/slider.php:235
+msgid "Disable"
+msgstr ""
+
+#: src/helpers/layout/slider.php:350
+msgid "Dots"
+msgstr ""
+
+#: src/helpers/layout/slider.php:362 src/widgets/heading/heading.class.php:155
+#: src/widgets/icon-box/icon-box.class.php:69
+#: src/widgets/image-box/image-box.class.php:65
+#: src/widgets/team-member/team-member.class.php:108
+#: src/widgets/team-member/team-member.class.php:328
+msgid "Position"
+msgstr ""
+
+#: src/helpers/layout/slider.php:367
+msgid "Outset"
+msgstr ""
+
+#: src/helpers/layout/slider.php:368
+msgid "Inset"
+msgstr ""
+
+#: src/helpers/layout/slider.php:414
+msgid "Arrow"
+msgstr ""
+
+#: src/helpers/layout/slider.php:424
+msgid "Arrow Position"
+msgstr ""
+
+#: src/helpers/layout/slider.php:433
+msgid "Vertical Center"
+msgstr ""
+
+#: src/helpers/layout/slider.php:437
+msgid "Horizontal Center"
+msgstr ""
+
+#: src/helpers/layout/slider.php:474 src/helpers/layout/slider.php:510
+#: src/widgets/fancy-text/fancy-text.class.php:310
+#: src/widgets/image-comparison/image-comparison.class.php:389
+#: src/widgets/image-comparison/image-comparison.class.php:520
+#: src/widgets/Image-marker/Image-marker.class.php:266
+#: src/widgets/Image-marker/Image-marker.class.php:436
+msgid "Background"
+msgstr ""
+
+#: src/widgets/class-dnetor-widget-base.php:52
+#, php-format
+msgid "Failed to load template with slug \"%s\" and name \"%s\"."
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:27
+#: src/widgets/accordion/accordion.class.php:80
+msgid "Accordion"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:75
+msgid "Accordion Type"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:81
+msgid "Toggle"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:89
+#: src/widgets/accordion/accordion.class.php:131
+msgid "Toggle Icon"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:99
+msgid "Speed (ms)"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:109
+msgid "Title Tag"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:124
+#: src/widgets/client-logo/client-logo.class.php:96
+#: src/widgets/icon-box/icon-box.class.php:185
+#: src/widgets/icon-box/icon-box.class.php:241
+#: src/widgets/image-box/image-box.class.php:149
+#: src/widgets/image-box/image-box.class.php:218
+#: src/widgets/pricing-table/pricing-table.class.php:228
+#: src/widgets/pricing-table/pricing-table.class.php:605
+#: src/widgets/team-member/team-member.class.php:163
+msgid "Items"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:149
+msgid "Active as Default"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:159
+msgid "Enable Tab Icon"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:170
+msgid "Opened Tab"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:197
+msgid "Closed Tab"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:227
+#: src/widgets/accordion/accordion.class.php:230
+msgid "Tab Title"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:243
+msgid "Content Type"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:247
+msgid "Saved Templates"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:256
+msgid "Choose Template"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:269
+msgid "Tab Content"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:271
+msgid ""
+"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio, neque qui "
+"velit"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:285
+msgid "Accordion Tab Title 1"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:286
+msgid "Accordion Tab Title 2"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:287
+msgid "Accordion Tab Title 3"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:369
+#: src/widgets/accordion/accordion.class.php:462
+#: src/widgets/heading/heading.class.php:243
+#: src/widgets/mailchimp/mailchimp.class.php:327
+#: src/widgets/pricing-table/pricing-table.class.php:406
+#: src/widgets/pricing-table/pricing-table.class.php:458
+#: src/widgets/pricing-table/pricing-table.class.php:548
+#: src/widgets/pricing-table/pricing-table.class.php:833
+#: src/widgets/team-member/team-member.class.php:220
+msgid "Margin"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:386
+msgid "Tabs"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:401
+#: src/widgets/accordion/accordion.class.php:803
+#: src/widgets/flip-box/flip-box.class.php:773
+#: src/widgets/flip-box/flip-box.class.php:1225
+#: src/widgets/pricing-table/pricing-table.class.php:613
+#: src/widgets/pricing-table/pricing-table.class.php:783
+msgid "Icon Size"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:420
+msgid "Icon Gap"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:439
+msgid "Distance"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:497
+#: src/widgets/accordion/accordion.class.php:560
+#: src/widgets/accordion/accordion.class.php:624
+#: src/widgets/mailchimp/mailchimp.class.php:285
+#: src/widgets/pricing-table/pricing-table.class.php:257
+#: src/widgets/pricing-table/pricing-table.class.php:729
+msgid "Icon Color"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:596
+#: src/widgets/accordion/accordion.class.php:759
+msgid "Active"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:665
+msgid "Icon Caret"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:824
+#: src/widgets/flip-box/flip-box.class.php:829
+#: src/widgets/flip-box/flip-box.class.php:1281
+msgid "Icon Padding"
+msgstr ""
+
+#: src/widgets/accordion/accordion.class.php:836
+msgid "Icon Radius"
+msgstr ""
+
+#: src/widgets/ai-chatbot/ai-chatbot.class.php:24
+msgid "Ai Chatbot"
+msgstr ""
+
+#: src/widgets/ai-chatbot/ai-chatbot.class.php:58
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:59
+msgid "Key GPT"
+msgstr ""
+
+#: src/widgets/ai-chatbot/ai-chatbot.class.php:67
+msgid "Placeholder"
+msgstr ""
+
+#: src/widgets/ai-chatbot/ai-chatbot.class.php:69
+msgid "Write your message here..."
+msgstr ""
+
+#: src/widgets/ai-chatbot/ai-chatbot.class.php:78
+msgid "Send"
+msgstr ""
+
+#: src/widgets/ai-chatbot/ai-chatbot.tpl.php:17
+msgid "Hi! May I help you?"
+msgstr ""
+
+#: src/widgets/ai-chatbot/ai-chatbot.tpl.php:19
+msgid "New Chat"
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:24
+msgid "Ai Text To Image"
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:66
+msgid "Number Image"
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:77
+msgid "Size Image"
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:81
+msgid "256x256"
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:82
+msgid "512x512"
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:83
+msgid "1024x1024"
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:127
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:172
+#: src/widgets/image-comparison/image-comparison.class.php:275
+msgid "Typography"
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:141
+msgid "Prompt"
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.class.php:160
+#: src/widgets/icon-box/icon-box.class.php:612
+#: src/widgets/image-box/image-box.class.php:482
+msgid "Color Hover"
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.tpl.php:15
+msgid "Describe what you want or click \"Prompts Sample\""
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.tpl.php:17
+#: src/widgets/ai-text-to-image/ai-text-to-image.tpl.php:20
+msgid "Generate"
+msgstr ""
+
+#: src/widgets/ai-text-to-image/ai-text-to-image.tpl.php:21
+msgid "Recent prompts:"
+msgstr ""
+
+#: src/widgets/client-logo/client-logo.class.php:23
+msgid "Client Logo"
+msgstr ""
+
+#: src/widgets/client-logo/client-logo.class.php:57
+#: src/widgets/countdown/countdown.class.php:275
+#: src/widgets/flip-box/flip-box.class.php:71
+#: src/widgets/flip-box/flip-box.class.php:224
+msgid "None"
+msgstr ""
+
+#: src/widgets/client-logo/client-logo.class.php:58
+#: src/widgets/client-logo/client-logo.class.php:146
+#: src/widgets/client-logo/client-logo.class.php:190
+msgid "Gray"
+msgstr ""
+
+#: src/widgets/client-logo/client-logo.class.php:59
+#: src/widgets/flip-box/flip-box.class.php:395
+msgid "Fade"
+msgstr ""
+
+#: src/widgets/client-logo/client-logo.class.php:69
+#: src/widgets/video-popup/video-popup.class.php:351
+msgid "Logo"
+msgstr ""
+
+#: src/widgets/client-logo/client-logo.class.php:168
+#: src/widgets/client-logo/client-logo.class.php:212
+#: src/widgets/flip-box/flip-box.class.php:642
+#: src/widgets/flip-box/flip-box.class.php:1094
+#: src/widgets/image-box/image-box.class.php:301
+#: src/widgets/image-box/image-box.class.php:356
+msgid "Opacity"
+msgstr ""
+
+#: src/widgets/contact-form-7/contact-form-7.class.php:21
+msgid "Contact Form 7"
+msgstr ""
+
+#: src/widgets/contact-form-7/contact-form-7.class.php:43
+msgid "Select a Contact Form"
+msgstr ""
+
+#: src/widgets/contact-form-7/contact-form-7.class.php:49
+msgid "Create a Form First"
+msgstr ""
+
+#: src/widgets/contact-form-7/contact-form-7.class.php:74
+msgid "Select Form"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:27
+msgid "Countdown"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:68
+#: src/widgets/gallery-metro/gallery-metro.class.php:240
+#: src/widgets/mailchimp/mailchimp.class.php:61
+#: src/widgets/pricing-table/pricing-table.class.php:82
+#: src/widgets/pricing-table/pricing-table.class.php:324
+#: src/widgets/team-member/team-member.class.php:65
+msgid "Layout"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:72
+msgid "List view"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:76
+msgid "Grid View"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:87
+msgid "Due Date"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:90
+#, php-format
+msgid "Date set according to your timezone: %s."
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:102
+#: src/widgets/fancy-text/fancy-text.class.php:126
+#: src/widgets/flip-box/flip-box.class.php:379
+#: src/widgets/gallery-metro/gallery-metro.class.php:145
+msgid "Options"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:109
+msgid "Show Days"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:120
+msgid "Show Hours"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:131
+msgid "Show Minutes"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:142
+msgid "Show Seconds"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:153
+msgid "Show separate"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:164
+msgid "Show Timer Separate"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:178
+msgid "Show Label"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:189
+msgid "Custom Label"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:200
+#: src/widgets/countdown/countdown.class.php:202
+#: src/widgets/countdown/countdown.class.php:203
+#: src/widgets/countdown/countdown.class.php:702
+msgid "Days"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:215
+#: src/widgets/countdown/countdown.class.php:217
+#: src/widgets/countdown/countdown.class.php:218
+#: src/widgets/countdown/countdown.class.php:322
+#: src/widgets/countdown/countdown.class.php:325
+#: src/widgets/countdown/countdown.class.php:703
+msgid "Hours"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:230
+#: src/widgets/countdown/countdown.class.php:232
+#: src/widgets/countdown/countdown.class.php:233
+#: src/widgets/countdown/countdown.class.php:335
+#: src/widgets/countdown/countdown.class.php:338
+#: src/widgets/countdown/countdown.class.php:704
+msgid "Minutes"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:245
+#: src/widgets/countdown/countdown.class.php:247
+#: src/widgets/countdown/countdown.class.php:248
+#: src/widgets/countdown/countdown.class.php:705
+msgid "Seconds"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:265
+msgid "Expires"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:272
+msgid "Actions After Expire"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:276
+msgid "Redirect"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:278
+msgid "Show Message"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:279
+#: src/widgets/gallery-metro/gallery-metro.class.php:152
+#: src/widgets/video-popup/video-popup.class.php:297
+msgid "Loop"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:290
+#: src/widgets/countdown/countdown.class.php:628
+msgid "Message"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:306
+msgid "Redirect URL"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:353
+#: src/widgets/fancy-text/fancy-text.class.php:221
+#: src/widgets/flip-box/flip-box.class.php:443
+#: src/widgets/heading/heading.class.php:174
+msgid "Wrapper"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:389
+msgid "Vertical Alignment"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:407
+msgid "Item"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:417
+#: src/widgets/fancy-text/fancy-text.class.php:395
+#: src/widgets/Image-marker/Image-marker.class.php:446
+msgid "Box Shadow"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:491
+msgid "Label & Digits"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:499
+msgid "Digits"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:541
+#: src/widgets/image-comparison/image-comparison.class.php:223
+msgid "Label"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:573
+msgid "Separate & Message"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:581
+msgid "Separate"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:700
+msgid "Months"
+msgstr ""
+
+#: src/widgets/countdown/countdown.class.php:701
+msgid "Weeks"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:24
+#: src/widgets/counter/counter.class.php:53
+msgid "Counter"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:60
+msgid "Starting Number"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:72
+msgid "Ending Number"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:84
+msgid "Number Prefix"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:97
+msgid "Number Suffix"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:103
+msgid "Plus"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:110
+msgid "Animation Duration"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:121
+#: src/widgets/counter/counter.class.php:191
+#: src/widgets/flip-box/flip-box.class.php:846
+#: src/widgets/flip-box/flip-box.class.php:1297
+#: src/widgets/icon-box/icon-box.class.php:203
+#: src/widgets/icon-box/icon-box.class.php:574
+#: src/widgets/image-box/image-box.class.php:180
+#: src/widgets/image-box/image-box.class.php:444
+#: src/widgets/Image-marker/Image-marker.class.php:141
+#: src/widgets/Image-marker/Image-marker.class.php:309
+#: src/widgets/pricing-table/pricing-table.class.php:95
+#: src/widgets/pricing-table/pricing-table.class.php:359
+#: src/widgets/pricing-table/pricing-table.class.php:370
+msgid "Title"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:123
+#: src/widgets/counter/counter.class.php:124
+msgid "Cool Number"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:163
+msgid "Number"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:237
+msgid "Prefix"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:246
+msgid "Prefix Color"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:283
+msgid "Suffix"
+msgstr ""
+
+#: src/widgets/counter/counter.class.php:292
+msgid "Suffix Color"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:30
+msgid "Fancy Text"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:73
+msgid "Better"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:85
+#: src/widgets/fancy-text/fancy-text.class.php:281
+msgid "Animated Text"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:88
+msgid "Planned"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:89
+msgid "Designed"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:90
+msgid "Constructed"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:99
+msgid "Text Before"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:101
+msgid "This page is"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:108
+msgid "Text After"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:114
+#: src/widgets/heading/heading.class.php:95
+#: src/widgets/heading/heading.class.php:134
+msgid "HTML Tag"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:133
+msgid "Animation Type"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:136
+msgid "Typing"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:137
+msgid "Loading Bar"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:140
+msgid "Slider Right"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:141
+msgid "Slider Left"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:142
+msgid "Slider Top"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:143
+msgid "Slider Bottom"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:144
+msgid "Rotate Style"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:153
+msgid "Pause Time (Milliseconds)"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:155
+msgid ""
+"How long should the word/string stay visible? Set a value in milliseconds."
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:165
+msgid "Typing Speed"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:175
+msgid "Delay on Change"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:186
+msgid "Loop the Typing"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:201
+msgid "Display Type Cursor"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:236
+#: src/widgets/heading/heading.class.php:189
+#: src/widgets/image/image.class.php:168
+#: src/widgets/mailchimp/mailchimp.class.php:92
+msgid "Max Width"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:298
+msgid "Use Background"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:356
+msgid "Border Bar Waiting"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:379
+msgid "Before & After"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:429
+msgid "Padding Before"
+msgstr ""
+
+#: src/widgets/fancy-text/fancy-text.class.php:441
+msgid "Padding After"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:27
+msgid "Flip Box"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:59
+#: src/widgets/flip-box/flip-box.class.php:494
+msgid "Front"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:66
+#: src/widgets/flip-box/flip-box.class.php:219
+msgid "Graphic Element"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:90
+#: src/widgets/flip-box/flip-box.class.php:243
+#: src/widgets/image/image.class.php:56
+#: src/widgets/image-box/image-box.class.php:158
+#: src/widgets/Image-marker/Image-marker.class.php:64
+#: src/widgets/pricing-table/pricing-table.class.php:142
+#: src/widgets/team-member/team-member.class.php:79
+msgid "Choose Image"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:138
+#: src/widgets/flip-box/flip-box.class.php:291
+#: src/widgets/icon-box/icon-box.class.php:152
+#: src/widgets/team-member/team-member.class.php:445
+msgid "Stacked"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:139
+#: src/widgets/flip-box/flip-box.class.php:292
+#: src/widgets/icon-box/icon-box.class.php:153
+#: src/widgets/team-member/team-member.class.php:446
+msgid "Framed"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:154
+#: src/widgets/flip-box/flip-box.class.php:307
+#: src/widgets/icon-box/icon-box.class.php:166
+#: src/widgets/team-member/team-member.class.php:459
+msgid "Circle"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:168
+#: src/widgets/flip-box/flip-box.class.php:321
+msgid "Title & Description"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:170
+msgid "Front title"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:171
+#: src/widgets/flip-box/flip-box.class.php:324
+#: src/widgets/heading/heading.class.php:71
+#: src/widgets/icon-box/icon-box.class.php:208
+#: src/widgets/image-box/image-box.class.php:185
+msgid "Enter your title"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:183
+#: src/widgets/flip-box/flip-box.class.php:336
+#: src/widgets/flip-box/flip-box.class.php:885
+#: src/widgets/flip-box/flip-box.class.php:1336
+#: src/widgets/heading/heading.class.php:108
+#: src/widgets/heading/heading.class.php:302
+#: src/widgets/icon-box/icon-box.class.php:135
+#: src/widgets/icon-box/icon-box.class.php:216
+#: src/widgets/icon-box/icon-box.class.php:632
+#: src/widgets/image-box/image-box.class.php:131
+#: src/widgets/image-box/image-box.class.php:193
+#: src/widgets/image-box/image-box.class.php:502
+#: src/widgets/Image-marker/Image-marker.class.php:350
+#: src/widgets/team-member/team-member.class.php:119
+#: src/widgets/team-member/team-member.class.php:385
+msgid "Description"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:185
+#: src/widgets/flip-box/flip-box.class.php:338
+msgid "This is front description."
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:186
+#: src/widgets/flip-box/flip-box.class.php:339
+#: src/widgets/icon-box/icon-box.class.php:221
+#: src/widgets/image-box/image-box.class.php:198
+msgid "Enter your description"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:199
+#: src/widgets/flip-box/flip-box.class.php:352
+#: src/widgets/icon-box/icon-box.class.php:269
+#: src/widgets/image-box/image-box.class.php:246
+msgid "Title HTML Tag"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:212
+#: src/widgets/flip-box/flip-box.class.php:946
+msgid "Back"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:323
+msgid "Back title"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:386
+msgid "Flip Effect"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:390
+msgid "Flip"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:391
+msgid "Slide"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:392
+msgid "Push"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:403
+msgid "Flip Direction"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:409
+msgid "Up"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:410
+msgid "Down"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:425
+msgid "3D Depth"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:525
+#: src/widgets/flip-box/flip-box.class.php:977
+msgid "Vertical Position"
+msgstr ""
+
+#: src/widgets/flip-box/flip-box.class.php:794
+#: src/widgets/flip-box/flip-box.class.php:1246
+msgid "Icon Rotate"
+msgstr ""
+
+#: src/widgets/gallery-grid/gallery-grid.class.php:19
+msgid "Gallery Grid"
+msgstr ""
+
+#: src/widgets/gallery-justify/gallery-justify.class.php:23
+msgid "Gallery Justify"
+msgstr ""
+
+#: src/widgets/gallery-justify/gallery-justify.class.php:109
+msgid "Last Row"
+msgstr ""
+
+#: src/widgets/gallery-justify/gallery-justify.class.php:113
+msgid "Justify"
+msgstr ""
+
+#: src/widgets/gallery-justify/gallery-justify.class.php:114
+msgid "No Justify"
+msgstr ""
+
+#: src/widgets/gallery-justify/gallery-justify.class.php:126
+msgid "Max Row"
+msgstr ""
+
+#: src/widgets/gallery-justify/gallery-justify.class.php:137
+msgid "Height Row"
+msgstr ""
+
+#: src/widgets/gallery-masonry/gallery-masonry.class.php:20
+msgid "Gallery Masonry"
+msgstr ""
+
+#: src/widgets/gallery-metro/gallery-metro.class.php:23
+msgid "Gallery Metro"
+msgstr ""
+
+#: src/widgets/gallery-metro/gallery-metro.class.php:164
+msgid "Ratio Width"
+msgstr ""
+
+#: src/widgets/gallery-metro/gallery-metro.class.php:176
+msgid "Ratio Height"
+msgstr ""
+
+#: src/widgets/gallery-metro/gallery-metro.class.php:190
+msgid "Number Row"
+msgstr ""
+
+#: src/widgets/gallery-metro/gallery-metro.class.php:202
+#: src/widgets/gallery-metro/gallery-metro.class.php:227
+msgid "7"
+msgstr ""
+
+#: src/widgets/gallery-metro/gallery-metro.class.php:203
+#: src/widgets/gallery-metro/gallery-metro.class.php:228
+msgid "8"
+msgstr ""
+
+#: src/widgets/gallery-metro/gallery-metro.class.php:204
+#: src/widgets/gallery-metro/gallery-metro.class.php:229
+msgid "9"
+msgstr ""
+
+#: src/widgets/gallery-metro/gallery-metro.class.php:205
+#: src/widgets/gallery-metro/gallery-metro.class.php:230
+msgid "10"
+msgstr ""
+
+#: src/widgets/gallery-metro/gallery-metro.class.php:206
+#: src/widgets/gallery-metro/gallery-metro.class.php:231
+msgid "11"
+msgstr ""
+
+#: src/widgets/gallery-metro/gallery-metro.class.php:215
+msgid "Number Column"
+msgstr ""
+
+#: src/widgets/heading/heading.class.php:29
+#: src/widgets/heading/heading.class.php:62
+#: src/widgets/heading/heading.class.php:235
+msgid "Heading"
+msgstr ""
+
+#: src/widgets/heading/heading.class.php:72
+msgid "Add Your Heading Text Here"
+msgstr ""
+
+#: src/widgets/heading/heading.class.php:73
+msgid ""
+"Wrap any words with &lt;mark&gt;&lt;/mark&gt; tag to make them highlight."
+msgstr ""
+
+#: src/widgets/heading/heading.class.php:122
+#: src/widgets/heading/heading.class.php:346
+msgid "Sub Heading"
+msgstr ""
+
+#: src/widgets/heading/heading.class.php:146
+#: src/widgets/heading/heading.class.php:150
+#: src/widgets/heading/heading.class.php:559
+msgid "Divider"
+msgstr ""
+
+#: src/widgets/heading/heading.class.php:158
+msgid "Before Heading"
+msgstr ""
+
+#: src/widgets/heading/heading.class.php:159
+msgid "After Heading"
+msgstr ""
+
+#: src/widgets/heading/heading.class.php:180
+msgid "Text Align"
+msgstr ""
+
+#: src/widgets/heading/heading.class.php:390
+msgid "Highlight Words"
+msgstr ""
+
+#: src/widgets/heading/heading.class.php:433
+#: src/widgets/heading/heading.class.php:510
+msgid "Border Spacing"
+msgstr ""
+
+#: src/widgets/heading/heading.class.php:454
+#: src/widgets/heading/heading.class.php:531
+#: src/widgets/icon-box/icon-box.class.php:531
+#: src/widgets/mailchimp/mailchimp.class.php:225
+#: src/widgets/mailchimp/mailchimp.class.php:346
+#: src/widgets/team-member/team-member.class.php:474
+msgid "Border Width"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:27
+msgid "Icon Box"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:140
+#: src/widgets/image-box/image-box.class.php:136
+msgid "Full"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:246
+msgid "Title Icon Box 01"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:247
+#: src/widgets/icon-box/icon-box.class.php:252
+#: src/widgets/icon-box/icon-box.class.php:257
+#: src/widgets/image-box/image-box.class.php:224
+#: src/widgets/image-box/image-box.class.php:229
+#: src/widgets/image-box/image-box.class.php:234
+#: src/widgets/team-member/team-member.class.php:124
+#: src/widgets/team-member/team-member.class.php:170
+#: src/widgets/team-member/team-member.class.php:176
+#: src/widgets/team-member/team-member.class.php:182
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:251
+msgid "Title Icon Box 02"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:256
+msgid "Title Icon Box 03"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:287
+#: src/widgets/icon-box/icon-box.class.php:297
+msgid "SVG Draw"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:293
+msgid "Note: Animate works only with Stroke SVG Icon."
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:302
+msgid "Play on hover"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:313
+msgid "Delayed"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:314
+msgid "Sync"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:315
+msgid "One By One"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:357
+#: src/widgets/icon-box/icon-box.class.php:395
+msgid "Primary Color"
+msgstr ""
+
+#: src/widgets/icon-box/icon-box.class.php:370
+#: src/widgets/icon-box/icon-box.class.php:408
+msgid "Secondary Color"
+msgstr ""
+
+#: src/widgets/image-box/image-box.class.php:29
+msgid "Image Box"
+msgstr ""
+
+#: src/widgets/image-box/image-box.class.php:223
+msgid "Title Image Box 01"
+msgstr ""
+
+#: src/widgets/image-box/image-box.class.php:228
+msgid "Title Image Box 02"
+msgstr ""
+
+#: src/widgets/image-box/image-box.class.php:233
+msgid "Title Image Box 03"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:26
+msgid "Image Comparison"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:69
+msgid "Before Image"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:80
+msgid "After Image"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:100
+msgid "Start Amount"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:113
+msgid "Direction"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:126
+msgid "Action Move"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:131
+msgid "Handle Only"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:132
+msgid "Click"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:152
+msgid "Before Label"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:164
+msgid "After Label"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:208
+msgid "Overlay Background Color"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:447
+msgid "Handler"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:455
+msgid "Separator"
+msgstr ""
+
+#: src/widgets/image-comparison/image-comparison.class.php:475
+msgid "Handle"
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:28
+msgid "Image Marker"
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:101
+msgid "Marker Text"
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:143
+#: src/widgets/Image-marker/Image-marker.class.php:205
+msgid "Marker #1"
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:152
+msgid "Lorem ipsum pisaci volupt atem accusa saes ntisdumtiu loperm asaerks."
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:159
+msgid "X Position"
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:180
+msgid "Y Position"
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:206
+#: src/widgets/Image-marker/Image-marker.class.php:212
+#: src/widgets/Image-marker/Image-marker.class.php:218
+msgid "This is content marker."
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:211
+msgid "Marker #2"
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:217
+msgid "Marker #3"
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:234
+msgid "Popup Content"
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:385
+msgid "Marker"
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:393
+msgid "Hover Rotate"
+msgstr ""
+
+#: src/widgets/Image-marker/Image-marker.class.php:405
+msgid "Arrow Color"
+msgstr ""
+
+#: src/widgets/instagram/instagram.class.php:22
+msgid "Instagram"
+msgstr ""
+
+#: src/widgets/instagram/instagram.class.php:60
+msgid "Instagram Access Token"
+msgstr ""
+
+#: src/widgets/instagram/instagram.class.php:70
+msgid "Item Limit"
+msgstr ""
+
+#: src/widgets/instagram/instagram.class.php:101
+msgid "Overlay"
+msgstr ""
+
+#: src/widgets/instagram/instagram.class.php:154
+#: src/widgets/team-member/team-member.class.php:620
+msgid "Font Size"
+msgstr ""
+
+#: src/widgets/instagram/instagram.tpl.php:23
+#: src/widgets/instagram/instagram.tpl.php:29
+msgid "Incorrect user ID specified."
+msgstr ""
+
+#: src/widgets/instagram/instagram.tpl.php:35
+msgid "No images displayed."
+msgstr ""
+
+#: src/widgets/mailchimp/mailchimp.class.php:30
+msgid "MailChimp"
+msgstr ""
+
+#: src/widgets/mailchimp/mailchimp.class.php:65
+#: src/widgets/pricing-table/pricing-table.class.php:328
+msgid "Layout 01"
+msgstr ""
+
+#: src/widgets/mailchimp/mailchimp.class.php:70
+msgid "Mailchimp Id"
+msgstr ""
+
+#: src/widgets/mailchimp/mailchimp.class.php:71
+msgid "Input the id of form. Leave blank to show default form."
+msgstr ""
+
+#: src/widgets/mailchimp/mailchimp.class.php:135
+msgid "Field"
+msgstr ""
+
+#: src/widgets/mailchimp/mailchimp.class.php:170
+msgid "Placeholder Color"
+msgstr ""
+
+#: src/widgets/mailchimp/mailchimp.class.php:183
+msgid "Focus"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:29
+msgid "Pricing Table"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:87
+msgid "Layout 1"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:97
+msgid "Enter the title"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:104
+msgid "Sub Title"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:106
+msgid "The sub title."
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:173
+#: src/widgets/pricing-table/pricing-table.class.php:180
+#: src/widgets/pricing-table/pricing-table.class.php:478
+#: src/widgets/pricing-table/pricing-table.class.php:486
+msgid "Price"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:182
+msgid "99"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:189
+msgid "Price Currency"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:191
+msgid "$"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:198
+msgid "Price Period"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:200
+msgid "month"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:207
+msgid "Postion Currency"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:283
+msgid "Feature Item #1"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:284
+msgid "Feature Item #2"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:285
+msgid "Feature Item #3"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:307
+#: src/widgets/pricing-table/pricing-table.class.php:341
+#: src/widgets/pricing-table/pricing-table.class.php:666
+msgid "Featured"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:314
+msgid "Enable Featured"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:422
+msgid "Subtitle"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:511
+msgid "Currency"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:563
+msgid "Period"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:641
+msgid "Border Type"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:757
+msgid "Icon Hover Color"
+msgstr ""
+
+#: src/widgets/pricing-table/pricing-table.class.php:768
+msgid "Background Hover Color"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:27
+msgid "Team Member"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:100
+#: src/widgets/team-member/team-member.class.php:250
+msgid "Name"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:113
+msgid "Designer"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:144
+msgid "Show Social"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:151
+msgid "Socials"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:152
+msgid ""
+"Each social platform should be listed on a separate line, with the icon "
+"class and URL separated by \"|\". For example: \"fab fa-facebook|https://"
+"facebook.com\"."
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:168
+msgid "Jonh Henry"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:169
+msgid "Developers"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:174
+msgid "Marry Queen"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:175
+msgid "Design"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:180
+msgid "David Brian"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:181
+msgid "Developer"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:354
+msgid "Custom Class"
+msgstr ""
+
+#: src/widgets/team-member/team-member.class.php:434
+msgid "Social"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:27
+msgid "Video Popup"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:66
+msgid "Classic"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:137
+msgid "Video"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:144
+msgid "Source"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:148
+msgid "YouTube"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:149
+msgid "Vimeo"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:150
+msgid "Dailymotion"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:151
+msgid "Self Hosted"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:169
+#: src/widgets/video-popup/video-popup.class.php:191
+#: src/widgets/video-popup/video-popup.class.php:212
+#: src/widgets/video-popup/video-popup.class.php:268
+msgid "Enter your URL"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:224
+msgid "External URL"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:235
+msgid "Choose File"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:254
+msgid "URL"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:279
+msgid "Video Options"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:288
+msgid "Mute"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:309
+msgid "Player Controls"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:324
+msgid "Video Info"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:338
+msgid "Modest Branding"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:365
+msgid "Privacy Mode"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:367
+msgid ""
+"When you turn on privacy mode, YouTube won't store information about "
+"visitors on your website unless they play the video."
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:378
+msgid "Suggested Videos"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:381
+msgid "Current Video Channel"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:382
+msgid "Any Video"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:393
+msgid "Intro Title"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:407
+msgid "Intro Portrait"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:421
+msgid "Intro Byline"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:435
+msgid "Controls Color"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:447
+msgid "Download Button"
+msgstr ""
+
+#: src/widgets/video-popup/video-popup.class.php:460
+msgid "Poster"
+msgstr ""

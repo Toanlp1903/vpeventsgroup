@@ -1,0 +1,34 @@
+@import "settings/mixins";
+@import "settings/variables";
+
+@import "loop/effect";
+@import "loop/button";
+
+div.dnetor-col-5 {
+    @include flex(0 0 20%);
+    max-width: 20%;
+}
+
+@media (min-width: 992px) {
+    div.dnetor-col-lg-5 {
+        @include flex(0 0 20%);
+        max-width: 20%;
+    }
+}
+
+@media (min-width: 768px) {
+    div.dnetor-col-md-5 {
+        @include flex(0 0 20%);
+        max-width: 20%;
+    }
+}
+
+.dnetor-icons {
+    svg {
+        width: 0.8em;
+    }
+}
+
+mark {
+    background-color: transparent;
+}

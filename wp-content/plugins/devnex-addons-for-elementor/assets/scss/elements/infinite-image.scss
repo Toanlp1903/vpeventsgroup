@@ -1,0 +1,9 @@
+@import "../settings/_mixins";
+@import "../settings/_variables";
+
+.dnetor-infinite-image {
+    .slider-item {
+        @include d-flex();
+        align-items: center;
+    }
+}

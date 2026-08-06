@@ -1,0 +1,46 @@
+# =====================================================================
+# XUONG DONG: LUON DUNG LF
+#
+# Local la Windows (CRLF), host la Linux (LF). Neu de git tu xu ly theo
+# mac dinh, moi file PHP se doi toan bo xuong dong khi checkout -> diff
+# rac, va mot so file (.sh, .htaccess) co the hong tren host.
+# Khoa cung eol=lf de file trong repo VA trong thu muc lam viec deu la LF.
+# =====================================================================
+
+* text=auto eol=lf
+
+*.php   text eol=lf
+*.js    text eol=lf
+*.css   text eol=lf
+*.scss  text eol=lf
+*.json  text eol=lf
+*.xml   text eol=lf
+*.svg   text eol=lf
+*.txt   text eol=lf
+*.md    text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.sh    text eol=lf
+*.pot   text eol=lf
+*.po    text eol=lf
+
+.htaccess    text eol=lf
+.gitignore   text eol=lf
+.gitattributes text eol=lf
+
+# --- Nhi phan: khong dung den, khong so sanh ---
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.ttf  binary
+*.eot  binary
+*.otf  binary
+*.mo   binary
+*.pdf  binary
+*.zip  binary
+*.mp4  binary

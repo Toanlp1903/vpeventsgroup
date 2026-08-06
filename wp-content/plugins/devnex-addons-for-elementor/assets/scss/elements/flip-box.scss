@@ -1,0 +1,252 @@
+@import "../settings/_mixins";
+@import "../settings/_variables";
+
+.dnetor-flip-box {
+    height: 300px;
+    position: relative;
+    .dnetor-flip-box-icon .elementor-icon,
+    .dnetor-flip-flip-image {
+        margin-bottom: 1rem;
+        display: inline-block;
+    }
+    .dnetor-flip-box-description {
+        margin-top: 1rem;
+        margin-bottom: 0;
+    }
+    .dnetor-flip-box-icon .elementor-icon {
+        color: rgba(0, 0, 0, 0.5);
+    }
+    .dnetor-flip-box-title,
+    .dnetor-flip-box-description,
+    .dnetor-flip-box-icon .elementor-icon {
+        color: #fff;
+    }
+    .elementor-view-stacked {
+        .elementor-icon {
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+    }
+    .elementor-view-framed {
+        .elementor-icon {
+            border-color: #fff;
+        }
+    }
+    .dnetor-flip-flip-image {
+        font-size: 0;
+        width: 20%;
+        overflow: hidden;
+    }
+}
+
+.dnetor-flip-box-front {
+    background-color: $accent_color;
+    &.justify-content-center .dnetor-flip-content {
+        text-align: center;
+    }
+
+    &.justify-content-end .dnetor-flip-content {
+        text-align: right;
+    }
+}
+
+.dnetor-flip-box-back {
+    background-color: $primary_color;
+    display: block;
+    &.justify-content-center .dnetor-flip-content {
+        text-align: center;
+    }
+
+    &.justify-content-end .dnetor-flip-content {
+        text-align: right;
+    }
+}
+
+.dnetor-flip-box-front,
+.dnetor-flip-box-back {
+    @include d-flex();
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    padding: 1rem;
+    @include transition(all 0.6s ease-in-out);
+}
+
+.dnetor-flip-effect-flip {
+    -webkit-perspective: 1000px;
+    perspective: 1000px;
+    -webkit-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+    &.dnetor-flip-box:hover {
+        .dnetor-flip-box-back {
+            @include transform(none);
+        }
+    }
+
+    .dnetor-flip-box-front,
+    .dnetor-flip-box-back {
+        -webkit-transform-style: preserve-3d;
+        transform-style: preserve-3d;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+    }
+
+    .dnetor-flip-box-front {
+        @include transform(none);
+        z-index: 1;
+    }
+
+    &.direction-right {
+        .dnetor-flip-box-back {
+            @include transform(rotateX(0) rotateY(-180deg));
+        }
+
+        &:hover .dnetor-flip-box-front {
+            @include transform(rotateX(0) rotateY(180deg));
+        }
+    }
+
+    &.direction-left {
+        .dnetor-flip-box-back {
+            @include transform(rotateX(0) rotateY(180deg));
+        }
+
+        &:hover .dnetor-flip-box-front {
+            @include transform(rotateX(0) rotateY(-180deg));
+        }
+    }
+
+    &.direction-down {
+        .dnetor-flip-box-back {
+            @include transform(rotateX(180deg) rotateY(0));
+        }
+
+        &:hover .dnetor-flip-box-front {
+            @include transform(rotateX(-180deg) rotateY(0));
+        }
+    }
+
+    &.direction-up {
+        .dnetor-flip-box-back {
+            @include transform(rotateX(-180deg) rotateY(0));
+        }
+
+        &:hover .dnetor-flip-box-front {
+            @include transform(rotateX(180deg) rotateY(0));
+        }
+    }
+}
+
+.dnetor-flip-effect-push {
+    &.direction-down:hover .dnetor-flip-box-front {
+        @include transform(translateX(0) translateY(100%));
+    }
+
+    &.direction-up:hover .dnetor-flip-box-front {
+        @include transform(translateX(0) translateY(-100%));
+    }
+
+    &.direction-right:hover .dnetor-flip-box-front {
+        @include transform(translateX(100%) translateY(0));
+    }
+
+    &.direction-left:hover .dnetor-flip-box-front {
+        @include transform(translateX(-100%) translateY(0));
+    }
+}
+
+.dnetor-flip-effect-slide,
+.dnetor-flip-effect-push {
+    overflow: hidden;
+    &.dnetor-flip-box:hover {
+        .dnetor-flip-box-back {
+            @include transform(none);
+        }
+    }
+
+    &.direction-down .dnetor-flip-box-back {
+        @include transform(translateX(0) translateY(-100%));
+    }
+
+    &.direction-up .dnetor-flip-box-back {
+        @include transform(translateX(0) translateY(100%));
+    }
+
+    &.direction-right .dnetor-flip-box-back {
+        @include transform(translateX(-100%) translateY(0));
+    }
+
+    &.direction-left .dnetor-flip-box-back {
+        @include transform(translateX(100%) translateY(0));
+    }
+}
+
+.dnetor-flip-effect-zoom-in {
+    .dnetor-flip-box-back {
+        @include transition(
+                        transform 0.7s,
+                        opacity 0.5s 0.2s,
+                        -webkit-transform 0.7s
+        );
+        @include transform(scale(0.7));
+        opacity: 0;
+    }
+
+    &.dnetor-flip-box:hover .dnetor-flip-box-back {
+        @include transition(opacity 0.5s, transform 0.7s, -webkit-transform 0.7s);
+        @include transform(scale(1));
+        opacity: 1;
+    }
+}
+
+.dnetor-flip-effect-zoom-out {
+    .dnetor-flip-box-front {
+        @include transition(
+                        transform 0.7s,
+                        opacity 0.35s,
+                        width 0.1ms,
+                        -webkit-transform 0.7s
+        );
+        @include transform(scale(1));
+        opacity: 1;
+        z-index: 1;
+    }
+
+    &.dnetor-flip-box:hover .dnetor-flip-box-front {
+        @include transition(
+                        transform 0.8s,
+                        opacity 0.7s 0.1s,
+                        width 0.1ms 0.7s,
+                        -webkit-transform 0.8s
+        );
+        @include transform(scale(0.7));
+        opacity: 0;
+    }
+}
+
+.dnetor-flip-effect-fade {
+    .dnetor-flip-box-back {
+        opacity: 0;
+    }
+
+    &.dnetor-flip-box:hover .dnetor-flip-box-back {
+        opacity: 1;
+    }
+}
+
+.dnetor-flip-3d {
+    .dnetor-flip-content {
+        @include transform(translateZ(90px) scale(0.91));
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+}
+
+.dnetor-flip-box-flipped {
+    .dnetor-flip-box-front {
+        display: none !important;
+    }
+    .dnetor-flip-box-back {
+        opacity: 1;
+        @include transform(none !important);
+    }
+}

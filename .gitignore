@@ -1,0 +1,118 @@
+# =====================================================================
+# CHIEN LUOC: BO QUA TAT CA, ROI MO LAI TUNG THU MOT
+#
+# Ly do dung danh sach trang (whitelist) thay vi danh sach den:
+#   - WordPress core (wp-admin, wp-includes) tu cap nhat tren host,
+#     dua vao git chi gay xung dot moi lan WordPress len phien ban moi.
+#   - wp-config.php chua MAT KHAU DATABASE va 9 khoa bao mat -> khong
+#     bao gio duoc vao git.
+#   - wp-content/uploads nang 574MB, khong phai ma nguon.
+#   - Them plugin/theme moi thi phai mo cua cho no mot cach CO Y THUC,
+#     khong the vo tinh lot vao.
+#
+# Thu tu cac quy tac la QUAN TRONG: dong sau ghi de dong truoc.
+# =====================================================================
+
+
+# ---------------------------------------------------------------------
+# 1) Bo qua MOI THU o thu muc goc
+# ---------------------------------------------------------------------
+/*
+
+
+# ---------------------------------------------------------------------
+# 2) Giu lai chinh cac file cau hinh cua git
+# ---------------------------------------------------------------------
+!/.gitignore
+!/.gitattributes
+
+
+# ---------------------------------------------------------------------
+# 3) Mo duong xuong wp-content (van bo qua noi dung ben trong)
+# ---------------------------------------------------------------------
+!/wp-content/
+/wp-content/*
+
+
+# ---------------------------------------------------------------------
+# 4) mu-plugins — LOP BAO VE, quan trong nhat trong repo nay
+#
+# zz-vp-security.php la ma tu viet sau hai vu xam nhap thang 1 va
+# thang 7/2026. Khong bao gio bo thu muc nay ra khoi git.
+# ---------------------------------------------------------------------
+!/wp-content/mu-plugins/
+
+
+# ---------------------------------------------------------------------
+# 5) Theme hello-elementor (theme dang dung, khong co child theme)
+# ---------------------------------------------------------------------
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/hello-elementor/
+
+
+# ---------------------------------------------------------------------
+# 6) Tat ca plugin — CHI lay thu muc, KHONG lay file .zip cai dat
+#
+# Dong `!/wp-content/plugins/*/` co dau `/` o cuoi: chi mo cua cho
+# THU MUC. Nho vay sticky-chat-widget.1.3.8.zip nam canh do van bi bo qua.
+# ---------------------------------------------------------------------
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/*/
+
+
+# ---------------------------------------------------------------------
+# 7) Nhung plugin KHONG dua len host
+#
+# Hai plugin All-in-One chi can luc chuyen nha; HUONG-DAN-DEPLOY.md
+# yeu cau khong upload chung. __MACOSX la rac do giai nen tren macOS.
+# ---------------------------------------------------------------------
+/wp-content/plugins/all-in-one-wp-migration/
+/wp-content/plugins/all-in-one-wp-migration-unlimited-extension/
+/wp-content/plugins/__MACOSX/
+
+
+# ---------------------------------------------------------------------
+# 8) Loai "rac" o moi cap, ke ca trong cac thu muc da mo cua
+# ---------------------------------------------------------------------
+**/node_modules/
+**/vendor/composer/installed.json
+**/*.log
+**/*.zip
+**/*.tar
+**/*.tar.gz
+**/*.sql
+**/*.sql.gz
+**/.DS_Store
+**/Thumbs.db
+**/__MACOSX/
+**/*.bak
+**/*.orig
+**/*~
+
+
+# ---------------------------------------------------------------------
+# 9) TUYET DOI KHONG COMMIT — ghi lai cho ro rang
+#
+# Cac muc duoi day DA bi quy tac `/*` o muc 1 loai bo. Liet ke lai o day
+# de nguoi doc sau nay khong vo tinh them dau `!` mo cua cho chung.
+#
+#   /wp-config.php          mat khau database + 9 khoa bao mat
+#   /wp-config-sample.php   dang chua thong tin database that
+#   /.htaccess              cau hinh rieng cua tung moi truong, chep tay
+#   /error_log              log noi bo
+#   /*.sql                  2 ban dump 32MB, chua toan bo du lieu
+#   /wp-admin/ /wp-includes/  WordPress core, de host tu cap nhat
+#   /wp-content/uploads/    574MB anh video, dua len bang FTP
+#   /wp-content/debug.log
+#   /wp-content/ai1wm-backups/
+#   /wp-content/upgrade/ /wp-content/upgrade-temp-backup/
+# ---------------------------------------------------------------------
+
+
+# ---------------------------------------------------------------------
+# 10) Cong cu lam viec o local
+# ---------------------------------------------------------------------
+/.vscode/sftp.json
+/.idea/

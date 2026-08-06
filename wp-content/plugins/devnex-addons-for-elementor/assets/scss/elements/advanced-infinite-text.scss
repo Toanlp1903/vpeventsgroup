@@ -1,0 +1,9 @@
+@import "../settings/_mixins";
+@import "../settings/_variables";
+
+.dnetor-advanced-infinite-text {
+    .slider-item {
+        font-size: 100px;
+        white-space: nowrap;
+    }
+}

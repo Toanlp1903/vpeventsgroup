@@ -1,0 +1,16 @@
+@import "../settings/_mixins";
+
+.dnetor-mailchimp {
+    .mc4wp-form-fields {
+        @include d-flex();
+    }
+    label {
+        font-size: 0;
+    }
+    input[type="submit"] {
+        margin-left: 0.5rem;
+    }
+    p {
+        margin-bottom: 0;
+    }
+}

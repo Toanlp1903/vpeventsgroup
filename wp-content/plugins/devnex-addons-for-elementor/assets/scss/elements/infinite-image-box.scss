@@ -1,0 +1,27 @@
+@import "../settings/_mixins";
+@import "../settings/_variables";
+
+.dnetor-infinite-image-box {
+    padding: 5px 0;
+
+    .dnetor-image-box-item {
+        @include d-flex();
+        padding: 18px;
+        background-color: #fff;
+        border-radius: 18px;
+        border: 1px solid #eee;
+    }
+    .dnetor-image-box-title {
+        font-size: 16px;
+        color: $text_color;
+        font-weight: 500;
+    }
+
+    .dnetor-image-box-description {
+        margin-top: 0;
+    }
+
+    .dnetor-image {
+        width: 60px;
+    }
+}

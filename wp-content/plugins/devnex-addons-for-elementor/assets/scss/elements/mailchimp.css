@@ -1,0 +1,15 @@
+.dnetor-mailchimp .mc4wp-form-fields {
+  display: -ms-flexbox;
+  display: flex;
+}
+.dnetor-mailchimp label {
+  font-size: 0;
+}
+.dnetor-mailchimp input[type=submit] {
+  margin-left: 0.5rem;
+}
+.dnetor-mailchimp p {
+  margin-bottom: 0;
+}
+
+/*# sourceMappingURL=mailchimp.css.map */

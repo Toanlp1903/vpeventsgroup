@@ -1,0 +1,89 @@
+@import "../settings/_mixins";
+@import "../settings/_variables";
+
+.dnetor-accordion {
+    @include transition(all 0.3s);
+    .dnetor-accordion-item {
+        + .dnetor-accordion-item {
+            border-top: none;
+            margin-top: 30px;
+        }
+
+        box-sizing: border-box;
+        box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.15);
+        border-radius: 8px !important;
+
+        .dnetor-accordion-header {
+            cursor: pointer;
+            @include d-flex();
+            @include align-items-center();
+            @include justify-content-between();
+            @include transition(all .3s);
+            padding: 24px;
+
+            .dnetor-accordion-title {
+                flex-grow: 1;
+                margin: 0;
+            }
+
+            .accordion-icon {
+                font-size: 20px;
+                margin-left: 10px;
+                svg {
+                    width: 22px;
+                    height: 22px;
+                }
+            }
+
+            .fa-toggle {
+                transform: rotate(0deg);
+                z-index: 9;
+                @include transition(all 0.3s ease-in-out);
+            }
+
+            .dnetor-accordion-icon-closed {
+                display: block;
+            }
+
+            .dnetor-accordion-icon-opened {
+                display: none;
+            }
+        }
+
+        .dnetor-accordion-header {
+            &.item-active {
+                background-color: var(--e-global-color-accent);
+                color: #fff;
+
+                .accordion-icon {
+                    color: #fff;
+                    svg {
+                        fill: #fff;
+                    }
+                }
+
+                .fa-toggle {
+                    transform: rotate(90deg);
+                    z-index: 10;
+                }
+
+                .dnetor-accordion-icon-closed {
+                    display: none;
+                }
+
+                .dnetor-accordion-icon-opened {
+                    display: block;
+                }
+            }
+        }
+
+        .dnetor-accordion-content {
+            display: none;
+
+            padding: 24px;
+            p {
+                margin: 0;
+            }
+        }
+    }
+}

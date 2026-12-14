@@ -1,0 +1,53 @@
+# Deploy tu dong vpeventsgroup.com len hosting iNET.
+#
+# Luong: push len nhanh main tren GitHub
+#   -> GitHub Actions "git push" vao bare repo ~/vpeventsgroup.git tren host
+#   -> hook post-receive tren host checkout code vao
+#      /home/tkspeffbhosting/domains/vpeventsgroup.com
+#
+# Secret can co (Settings -> Secrets and variables -> Actions):
+#   DEPLOY_SSH_KEY  noi dung file khoa rieng vpevents_gha_deploy.
+#                   Key nay bi gioi han tren host: chi chay duoc
+#                   git-receive-pack vao repo deploy, khong mo duoc shell.
+
+name: Deploy len iNET
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Khong cho 2 lan deploy chay chong len nhau.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Lay ma nguon
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Cai SSH key
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          # Host key cua iNET (da doi chieu voi known_hosts tren may local ngay 14/12/2026).
+          echo '[103.57.220.206]:65333 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL6gj504MPOJjFh7xA/kEuTQa3BddGU3W6wZrE6FHv8x' >> ~/.ssh/known_hosts
+
+      - name: Day code len host
+        env:
+          GIT_SSH_COMMAND: ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes
+        run: |
+          git push ssh://tkspeffbhosting@103.57.220.206:65333/home/tkspeffbhosting/vpeventsgroup.git HEAD:refs/heads/main
+
+      - name: Xoa SSH key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key

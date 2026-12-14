@@ -26,6 +26,10 @@
 !/.gitignore
 !/.gitattributes
 
+# Workflow GitHub Actions (deploy tu dong). Hook tren host xoa thu muc
+# nay khoi DOCROOT sau moi lan deploy, nen no khong lo ra web.
+!/.github/
+
 
 # ---------------------------------------------------------------------
 # 3) Mo duong xuong wp-content (van bo qua noi dung ben trong)
